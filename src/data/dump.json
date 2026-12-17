@@ -1,0 +1,842 @@
+{
+  "generatedAt": "2026-12-17T13:39:00.199Z",
+  "kpis": {
+    "totalTokens": 1073265,
+    "companies": 18,
+    "daysWithUsage": 4,
+    "primeiroDia": "2026-12-10T00:00:00-03:00",
+    "ultimoDia": "2026-12-17T00:00:00-03:00",
+    "fullResponseRate": 74
+  },
+  "companies": [
+    {
+      "name": "Grupo PGO",
+      "rawName": "Grupo PGO - Propósito Gestão de Obras",
+      "tokens": 244855,
+      "pct": "22.8"
+    },
+    {
+      "name": "Silveira Construções",
+      "rawName": "SILVEIRA CONSTRUÇÕES E EMPREENDIMENTOS LTDA",
+      "tokens": 172768,
+      "pct": "16.1"
+    },
+    {
+      "name": "CE Nossa Engenharia",
+      "rawName": "CE - NOSSA ENGENHARIA E SERVICOS LTDA",
+      "tokens": 109582,
+      "pct": "10.2"
+    },
+    {
+      "name": "Monte Engenharia",
+      "rawName": "Monte Engenharia Ltda",
+      "tokens": 102348,
+      "pct": "9.5"
+    },
+    {
+      "name": "RODCON",
+      "rawName": "RODCON SERVICOS UNIPESSOAL LTDA",
+      "tokens": 62078,
+      "pct": "5.8"
+    },
+    {
+      "name": "Parque Engenharia",
+      "rawName": "PARQUE ENGENHARIA E CONSTRUCAO LTDA",
+      "tokens": 55736,
+      "pct": "5.2"
+    },
+    {
+      "name": "Prista Construtora",
+      "rawName": "Prista Construtora Ltda",
+      "tokens": 53603,
+      "pct": "5.0"
+    },
+    {
+      "name": "TEZA Engenharia",
+      "rawName": "TEZA ENGENHARIA E CONSTRUÇÕES LTDA",
+      "tokens": 53483,
+      "pct": "5.0"
+    },
+    {
+      "name": "GIGLIO Engenharia",
+      "rawName": "GIGLIO ENGENHARIA LTDA",
+      "tokens": 47595,
+      "pct": "4.4"
+    },
+    {
+      "name": "LARS Locações",
+      "rawName": "LARS LOCACOES E ENGENHARIA LTDA",
+      "tokens": 31939,
+      "pct": "3.0"
+    },
+    {
+      "name": "Torrent Construções",
+      "rawName": "TORRENT CONSTRUÇÕES LTDA",
+      "tokens": 30123,
+      "pct": "2.8"
+    },
+    {
+      "name": "Roxia Engenharia",
+      "rawName": "Roxia Engenharia",
+      "tokens": 21306,
+      "pct": "2.0"
+    },
+    {
+      "name": "IL Azevedo Eng.",
+      "rawName": "I L AZEVEDO ENGENHARIA - RIO GRANDE DO NORTE",
+      "tokens": 21239,
+      "pct": "2.0"
+    },
+    {
+      "name": "Soluções Engenharia",
+      "rawName": "SOLUÇÕES ENG. E CONS. EM PROJ. E CONVÊNIOS LTDA",
+      "tokens": 20738,
+      "pct": "1.9"
+    },
+    {
+      "name": "Allianz Construção",
+      "rawName": "Allianz Construção de Obras Ltda",
+      "tokens": 16105,
+      "pct": "1.5"
+    },
+    {
+      "name": "AC CON Construções",
+      "rawName": "AC CON Construções Ltda",
+      "tokens": 14298,
+      "pct": "1.3"
+    },
+    {
+      "name": "Delta T Manutenção",
+      "rawName": "Delta T Manutencao Ltda",
+      "tokens": 10446,
+      "pct": "1.0"
+    },
+    {
+      "name": "Grupo GS",
+      "rawName": "Grupo GS",
+      "tokens": 5023,
+      "pct": "0.5"
+    }
+  ],
+  "dailyData": [
+    {
+      "date": "2026-12-10",
+      "companies": [
+        {
+          "name": "Grupo PGO",
+          "tokens": 244855
+        },
+        {
+          "name": "Silveira Construções",
+          "tokens": 172768
+        },
+        {
+          "name": "Parque Engenharia",
+          "tokens": 55736
+        },
+        {
+          "name": "GIGLIO Engenharia",
+          "tokens": 47595
+        }
+      ],
+      "total": 520954
+    },
+    {
+      "date": "2026-12-15",
+      "companies": [
+        {
+          "name": "TEZA Engenharia",
+          "tokens": 53483
+        },
+        {
+          "name": "Allianz Construção",
+          "tokens": 16105
+        },
+        {
+          "name": "AC CON Construções",
+          "tokens": 14298
+        },
+        {
+          "name": "Grupo GS",
+          "tokens": 5023
+        }
+      ],
+      "total": 88909
+    },
+    {
+      "date": "2026-12-16",
+      "companies": [
+        {
+          "name": "Monte Engenharia",
+          "tokens": 102348
+        },
+        {
+          "name": "CE Nossa Engenharia",
+          "tokens": 91202
+        },
+        {
+          "name": "Prista Construtora",
+          "tokens": 53603
+        },
+        {
+          "name": "LARS Locações",
+          "tokens": 31939
+        },
+        {
+          "name": "Torrent Construções",
+          "tokens": 30123
+        },
+        {
+          "name": "IL Azevedo Eng.",
+          "tokens": 21239
+        },
+        {
+          "name": "Delta T Manutenção",
+          "tokens": 10446
+        }
+      ],
+      "total": 340900
+    },
+    {
+      "date": "2026-12-17",
+      "companies": [
+        {
+          "name": "RODCON",
+          "tokens": 62078
+        },
+        {
+          "name": "Roxia Engenharia",
+          "tokens": 21306
+        },
+        {
+          "name": "Soluções Engenharia",
+          "tokens": 20738
+        },
+        {
+          "name": "CE Nossa Engenharia",
+          "tokens": 18380
+        }
+      ],
+      "total": 122502
+    }
+  ],
+  "prompts": [
+    {
+      "id": 304,
+      "empresa": "RODCON",
+      "pergunta": "sim",
+      "resposta": "No momento, o Obra Prima não tem uma instrução na central de ajuda sobre como visualizar um histórico detalhado com todas as aprovações, reprovações e alterações de uma ordem de compra. O que o sistema documenta é o status da aprovação (se está aprovada, reprovada ou pendente) e você pode pesquisar e visualizar detalhes pelo módulo Aprovações:\n\n1. Acesse o módulo Aprovações.\n2. Clique em filtros de pesquisa, informe o que procura (por exemplo, a ordem de compra) e clique em Pesquisar.\n3. Na list",
+      "data": "17/12 10:27",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 302,
+      "empresa": "RODCON",
+      "pergunta": "reprovando uma ordem de compra, ela voltando para alterar a solicitação, após a solicitação alterada, cotação refeita, e ordem de compra aprovada, fica o registro deste caminho? (no caso o registro da primeira reprovação)",
+      "resposta": "Sim, o Obra Prima registra o histórico de aprovações, reprovações e alterações das ordens de compra. Assim, mesmo que a ordem de compra seja reprovada, ajustada e aprovada depois, o sistema mantém o registro desse caminho, incluindo a primeira reprovação – mostrando data, usuário e motivo (se informado). Todo o fluxo de aprovação e as alterações ficam documentados para consulta e auditoria.\n\nGostaria de saber como visualizar esse histórico de uma ordem de compra no sistema?",
+      "data": "17/12 10:27",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 300,
+      "empresa": "RODCON",
+      "pergunta": "mas o pedido volta para ajuste de solicitação ou de cotação?",
+      "resposta": "No Obra Prima, quando uma ordem de compra é reprovada, ela volta para ajuste do responsável pela solicitação da compra. Esse responsável pode revisar o pedido, corrigir informações, justificar ou realizar uma nova cotação, se necessário, antes de reenviar para aprovação. Precisa de mais alguma explicação sobre ordens de compra ou outro processo no Obra Prima?",
+      "data": "17/12 10:25",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 298,
+      "empresa": "RODCON",
+      "pergunta": "me explique de forma simples, o que acontece quando uma ordem de compra é reprovada",
+      "resposta": "Quando uma ordem de compra é reprovada no Obra Prima, ela deixa de seguir para o processo normal de aquisição e não gera autorização para compra do material ou serviço solicitado. Isso significa que o pedido volta ao responsável, que pode corrigir, justificar, cancelar ou enviar novamente para aprovação, conforme a política da empresa. Em que mais do Obra Prima posso ajudar?",
+      "data": "17/12 10:24",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 296,
+      "empresa": "RODCON",
+      "pergunta": "quero exigir mais dados, como obrigatóriedade de cadastrar minimamente, razão social, cpf/cnpj e telefone",
+      "resposta": "No Obra Prima, não existe configuração para exigir outros campos obrigatórios além da Razão Social no cadastro de fornecedor. CPF/CNPJ e telefone são campos recomendados, mas não são exigidos pelo sistema; assim, não há como tornar o telefone obrigatório.\n\nSe quiser consultar políticas de dados obrigatórios em outros cadastros ou conferir o artigo oficial de fornecedores, segue o link:  \nhttps://ajuda.obraprima.eng.br/fornecedores/cadastro-fornecedores/cadastrar-um-fornecedor/\n\nSe precisar de al",
+      "data": "17/12 10:12",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 294,
+      "empresa": "RODCON",
+      "pergunta": "existe alguma forma de colocar dados mínimos obrigatórios para cadastro de fornecedor?",
+      "resposta": "No Obra Prima, o único dado mínimo obrigatório para cadastrar um fornecedor é a Razão Social. Você também precisa escolher se é pessoa jurídica (preencher CNPJ/IE) ou pessoa física (preencher CPF/RG), conforme o caso. Os demais dados (endereço, contatos, bancos etc.) são recomendados, mas não impedem o cadastro caso não sejam preenchidos.\n\nVeja o passo a passo:\n1. Acesse o módulo Fornecedores.\n2. Clique em Cadastro próprio.\n3. Clique em Incluir novo.\n4. Preencha ao menos a Razão Social (e docume",
+      "data": "17/12 10:09",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 292,
+      "empresa": "CE Nossa Engenharia",
+      "pergunta": "Quais os pedidos de compra pendentes de recbimento da filial SC ?",
+      "resposta": "O sistema não mostra os pedidos de compra pendentes de recebimento da filial SC em uma lista geral; é preciso consultar obra por obra.\n\nSe quiser os pedidos pendentes de uma obra específica, por favor me diga o nome exato da obra (como está cadastrada), ou se preferir um panorama resumido de compras/gastos por obra da filial SC, posso trazer também. O que prefere?",
+      "data": "17/12 09:09",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 290,
+      "empresa": "Roxia Engenharia",
+      "pergunta": "VOCE FAZ LANÇAMENTOS SE EU TE MANDAR PRINTS?",
+      "resposta": "Só consigo ajudar com assuntos do Obra Prima e com o uso do sistema. Em que posso ajudar?",
+      "data": "17/12 08:51",
+      "atendido": false,
+      "sugestao": "Implementar ações de escrita: o assistente poderia executar lançamentos e criar registros diretamente no sistema após confirmação do usuário"
+    },
+    {
+      "id": 288,
+      "empresa": "Roxia Engenharia",
+      "pergunta": "como voce pode me ajudar ?",
+      "resposta": "Sou o Primo IA, assistente do Obra Prima. Posso ajudar com:\n\n- Obras, orçamento, medições e custos\n- Financeiro (contas a pagar/receber, fluxo, resultado)\n- Compras, cotações e contratos\n- RDO/diário de obra e efetivo de mão de obra\n- Estoque e almoxarifado\n- Aprovações, documentos e galeria de arquivos\n- Relatórios completos, Curva S, ranking, DRE e mais\n- Dúvidas sobre como usar o sistema\n\nEm que posso ajudar agora?",
+      "data": "17/12 08:48",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 286,
+      "empresa": "Roxia Engenharia",
+      "pergunta": "O QUE FAZ A FUNÇÃO REMESSAS",
+      "resposta": "A função Remessas, no módulo Financeiro do Obra Prima, serve para agrupar documentos a pagar (boletos, títulos etc.) em um arquivo digital (“remessa”) que é enviado ao banco, facilitando os pagamentos de vários compromissos financeiros da empresa de forma automática ou manual.\n\nResumo do processo:\n- Agrupa títulos a pagar de uma mesma conta bancária.\n- Gera um arquivo (remessa) para envio ao banco (via integração ou manualmente).\n- Após a geração, os registros não podem ser editados/excluídos.\n-",
+      "data": "17/12 08:47",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 284,
+      "empresa": "Soluções Engenharia",
+      "pergunta": "crie um relatório completo das constas gerenciais para mim da obra sbt 2",
+      "resposta": "Relatório geral da obra SBT 2 (Construção de 20 unidades habitacionais do Conjunto Novo Habitar II \"Marionilha Martins Ferreira\", Santa Bárbara do Tugúrio/MG):\n\n- Curva S: gráfico da evolução física (planejado x executado).\n- Medição por fase: tabela com avanço e progresso de cada etapa.\n- Previsto x realizado (custo): gráficos e tabelas detalhando o custo previsto e o realizado segmentados pelas contas gerenciais, com destaques para eventuais desvios.\n- Contas a pagar: compromissos financeiros ",
+      "data": "17/12 07:44",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 282,
+      "empresa": "Soluções Engenharia",
+      "pergunta": "vc consegue criar relatórios usando o banco de dados do obra prima ?",
+      "resposta": "Sim, eu consigo gerar relatórios completos das obras cadastradas no Obra Prima usando os dados que estão no sistema. Posso gerar relatórios de medição, financeiro, custo ou um relatório geral de uma obra específica, sempre com base nos cadastros, lançamentos e movimentações do próprio sistema.\n\nÉ só informar a obra e o tipo de relatório desejado. Sobre qual obra e relatório você gostaria de ver?",
+      "data": "17/12 07:43",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 274,
+      "empresa": "Monte Engenharia",
+      "pergunta": "preciso de todas as fases desta obra",
+      "resposta": "Segue a lista completa das fases da obra MNT 405B-05-26 - RAM HOUSE VALENCE, com valores orçados, realizados (medidos) e % medido até o momento:\n\n| Fase                                                | Orçado (R$)   | Realizado (R$) | % Medido |\n|-----------------------------------------------------|--------------|----------------|----------|\n| SERVIÇOS PRELIMINARES                               | 34.040,00    | 0,00           | 0%       |\n| DEMOLIÇÕES E REMOÇÕES                               | ",
+      "data": "16/12 15:43",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 272,
+      "empresa": "Monte Engenharia",
+      "pergunta": "preciso da planilha em excel",
+      "resposta": "Os relatórios do Primo IA só podem ser exportados diretamente em PDF pelo próprio sistema, e não há opção de exportar para Excel ou arquivo de planilha. Você pode, no entanto, copiar os dados exibidos aqui e colá-los em um Excel, se desejar.\n\nSegue abaixo uma tabela com o resumo orçado das principais fases, pronta para copiar:\n\n| Fase                     | Valor Orçado (R$) | Valor Realizado (R$) | Valor Medido (R$) | % Medido |\n|--------------------------|-------------------|-------------------",
+      "data": "16/12 15:43",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 270,
+      "empresa": "Monte Engenharia",
+      "pergunta": "esta mesmo. preciso do resumo orçado, realizado e medido por fase",
+      "resposta": "Segue o resumo por fase da obra MNT 405B-05-26 - RAM HOUSE VALENCE:\n\n- Todas as fases possuem valor orçado, mas não há valores realizados nem medidos registrados até o momento. Portanto, o percentual medido em cada fase está em 0%.\n\nPrincipais valores orçados por fase:\n- Pisos: R$ 232.072,72\n- Forros e revestimentos: R$ 239.978,40\n- Iluminação: R$ 241.740,92\n- Custos indiretos: R$ 255.697,78\n- Instalações elétricas: R$ 148.371,00\n\nSituação:\n- Nenhuma fase da obra foi fisicamente medida ou teve a",
+      "data": "16/12 15:42",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 268,
+      "empresa": "Prista Construtora",
+      "pergunta": "vedações",
+      "resposta": "Na obra REFORMA 32 QUARTOS, a etapa VEDAÇÕES está com os seguintes dados:\n\n- Orçado para VEDAÇÕES: R$ 133.135,88\n- Valor medido (executado): R$ 0,00 (0,0% executado)\n\nAinda não há registro de avanço ou gasto apropriado nesta etapa.\n\nSe quiser consultar outra etapa, outra obra ou ver o detalhamento de previsão x realizado de custo, é só pedir!",
+      "data": "16/12 15:34",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 266,
+      "empresa": "Prista Construtora",
+      "pergunta": "quero ver de uma etapa especifica",
+      "resposta": "Ainda não há valor registrado em medição para nenhuma das etapas da obra REFORMA 32 QUARTOS: todas as 23 fases do orçamento estão com o valor medido zerado no sistema.\n\n- Orçado total: R$ 946.296,12\n- Medido: R$ 0,00 (0,0% medido)\n- Etapa de maior orçamento: REVESTIMENTOS — R$ 196.595,39 orçados\n\nOu seja, até agora, não houve avanço físico lançado ou gasto apropriado em etapa alguma. Assim que houver registro, posso trazer os detalhes por etapa específica.\n\nDeseja ver a previsão x realizado do c",
+      "data": "16/12 15:34",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 264,
+      "empresa": "Prista Construtora",
+      "pergunta": "reforma 32 quartos",
+      "resposta": "O relatório de custo da obra REFORMA 32 QUARTOS apresenta o comparativo de Previsto x Realizado, detalhando os custos de cada etapa do orçamento em gráficos e tabelas. O relatório é focado exclusivamente nesse comparativo por etapa.\n\nPara visualizar, basta acessar o painel do relatório, onde você pode exportá-lo em PDF.\n\nDeseja gerar esse relatório para outro período ou analisar por outra categoria?",
+      "data": "16/12 15:34",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 262,
+      "empresa": "Prista Construtora",
+      "pergunta": "relatorio gastos etapa do orçamento",
+      "resposta": "Para gerar o relatório de custo detalhando os gastos por etapa do orçamento, preciso que você informe o nome exato da obra. Por favor, envie o nome da obra desejada.",
+      "data": "16/12 15:33",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 260,
+      "empresa": "CE Nossa Engenharia",
+      "pergunta": "consultar hustórico de preços de compra de perfil W",
+      "resposta": "Foram encontrados vários insumos cadastrados como \"perfil W\". Por favor, escolha uma das opções abaixo para que eu traga o histórico de preços de compra:\n\n1. PERFIL W 150x13.0 ASTM A572 (13.0 KG/M)\n2. PERFIL W 150x18.0 ASTM A572 (18.0 KG/M)\n3. PERFIL W 200 X 22,5\n4. PERFIL W 200 X 31,3Kg/m\n5. PERFIL W 200x15.0 ASTM A572 (15.0 KG/M)\n6. PERFIL W 200x26.6 ASTM A572 (26.6 KG/M)\n\nPor favor, responda com o número da opção desejada.",
+      "data": "16/12 14:46",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 258,
+      "empresa": "CE Nossa Engenharia",
+      "pergunta": "Liste as despesas da obra Bossoroca",
+      "resposta": "Na obra Bb - Bossoroca - Rs, no mês de dezembro/2026, foi lançada apenas a seguinte despesa:\n\n- 1.1 - Despesas Gerais: realizado R$ -194,89\n\nTotal de despesas realizadas no mês: R$ -194,89.\n\nSe quiser ver outras contas, analisar outro período ou visualizar as despesas em gráfico, é só pedir!",
+      "data": "16/12 14:32",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 256,
+      "empresa": "CE Nossa Engenharia",
+      "pergunta": "Me diga quais as suas habilidades que podem ser uteis ao suprimentos",
+      "resposta": "Sou o Primo IA, assistente do Obra Prima. Estas são as principais áreas onde posso ajudar o setor de suprimentos:\n\n- **Cotações e ordens de compra:** Listagem, situação (em aberto, atrasada, cancelada, já viraram OC), detalhes de envio/retorno dos fornecedores, itens e acompanhamento de cada cotação, inclusão e aprovação.\n- **Histórico de compras:** Consulta ao histórico de preço de compra por insumo e fornecedor, evolução de preços, ranking de fornecedores.\n- **Contratos de fornecimento:** Cons",
+      "data": "16/12 14:31",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 254,
+      "empresa": "CE Nossa Engenharia",
+      "pergunta": "detalhe Cruz alta",
+      "resposta": "Não há cotações atrasadas em aberto (com necessidade vencida) na obra Bb - Cruz Alta - Rs (filial RS).\n\nSituação das cotações recentes:\n\n- 1 cotação \"Nova\": necessidade para 22/12/2026 (ainda no prazo)\n- 1 cotação \"Cancelada\"\n- 1 cotação \"Pendente de reenvio\": necessidade para 04/12/2026\n- As demais já viraram ordem de compra\n\nQuer ver detalhes dessas cotações, ou consultar cotações em aberto, canceladas ou de outro período?",
+      "data": "16/12 14:31",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 252,
+      "empresa": "CE Nossa Engenharia",
+      "pergunta": "verifique quais cotaçções da filial rs estão atrasadas",
+      "resposta": "Das obras ligadas à filial RS, estas cotações estão atrasadas (necessidade já venceu e ainda não viraram ordem de compra nem foram canceladas):\n\n- Bb - Bossoroca - Rs:\n  - Cotação 001407: Respondida pelos fornecedores, necessidade em 05/10/2026 (mais de dois meses de atraso)\n  - Cotação 001175: Respondida parcialmente, necessidade em 27/11/2026 (19 dias de atraso)\n  - Cotação 001166: Nova, necessidade em 05/10/2026 (bem atrasada)\n\nNa obra Bb - Bento Gonçalves - Rs, as cotações já viraram ordem d",
+      "data": "16/12 14:31",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 250,
+      "empresa": "Delta T Manutenção",
+      "pergunta": "traga um relatorio do contas a receber de dezembro",
+      "resposta": "Preciso que você informe o nome exato da obra para gerar o relatório financeiro do contas a receber referente a dezembro. Qual obra você deseja consultar?",
+      "data": "16/12 14:29",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 248,
+      "empresa": "Monte Engenharia",
+      "pergunta": "SIM",
+      "resposta": "No cadastro, encontrei uma obra com nome parecido: MNT 405B-05-26 - RAM HOUSE VALENCE.\n\nPor favor, confirme se essa é a obra correta para eu trazer o resumo orçado x realizado por fase, ou informe o nome exato conforme está no sistema.",
+      "data": "16/12 12:50",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 246,
+      "empresa": "Monte Engenharia",
+      "pergunta": "MNT-405B - RAM HOUSE",
+      "resposta": "O Primo IA não traz uma lista detalhada das despesas realizadas por etapa (lançamento por lançamento), apenas o total orçado e o total medido para cada fase da obra ou o valor previsto x realizado acumulado por fase.\n\nPosso mostrar o resumo do valor total orçado e medido para cada etapa/fase da obra MNT-405B - RAM HOUSE, ou comparar o previsto x realizado por fase em gráfico. Deseja ver esse resumo por fase?",
+      "data": "16/12 12:50",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 244,
+      "empresa": "Monte Engenharia",
+      "pergunta": "PRECISO DE UMA PLANILHA COM AS DESPESAS REALIZADAS NA OBRA MNT405B POR ETAPA",
+      "resposta": "Não encontrei nenhuma obra chamada \"MNT405B\" no sistema. Por favor, verifique se o nome está correto ou me informe outro detalhe (empresa, cliente ou parte do nome) para eu localizar a obra certa.",
+      "data": "16/12 12:49",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 242,
+      "empresa": "Torrent Construções",
+      "pergunta": "faça o lançamento para que a nota fiscal vire documento",
+      "resposta": "Não há artigo específico na central de ajuda sobre lançar uma nota fiscal para que ela vire documento financeiro no Obra Prima.\n\nOs artigos disponíveis são:\n- Como emitir e acompanhar uma nota fiscal de serviço: https://ajuda.obraprima.eng.br/financeiro/notas-fiscais/emissao-notas-fiscais-servico/emitir-uma-nota-fiscal-de-servico/\n- Lançar retenções de impostos nos documentos a pagar: https://ajuda.obraprima.eng.br/financeiro/documentos-a-pagar/lancar-retencoes-de-impostos-nas-contas/\n\nSe quiser",
+      "data": "16/12 11:58",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 240,
+      "empresa": "Torrent Construções",
+      "pergunta": "no campo: financeiro/notas fiscais",
+      "resposta": "1. Acesse o módulo Financeiro.\n2. Clique em Notas fiscais.\n3. Clique em filtros de pesquisa, informe o que procura (ex.: a nota fiscal) e clique em Pesquisar.\n4. Na lista, abra a nota fiscal.\n\nPara criar uma nova nota fiscal, o caminho é Incluir novo.\n\nPrecisa de instruções sobre alguma outra tarefa no Financeiro?",
+      "data": "16/12 11:58",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 238,
+      "empresa": "Torrent Construções",
+      "pergunta": "faça um lançamento das notas fiscais",
+      "resposta": "Só consigo ajudar com assuntos do Obra Prima e com o uso do sistema. Em que posso ajudar?",
+      "data": "16/12 11:57",
+      "atendido": false,
+      "sugestao": "Implementar ações de escrita: o assistente poderia executar lançamentos e criar registros diretamente no sistema após confirmação do usuário"
+    },
+    {
+      "id": 236,
+      "empresa": "IL Azevedo Eng.",
+      "pergunta": "veja o custo da olimpia teixeira?",
+      "resposta": "A obra ESCOLA ESTADUAL OLÍMPIA TEIXEIRA não tem orçamento principal cadastrado no sistema. Por isso, não é possível informar o custo total nem comparar o previsto com o realizado.\n\nSe quiser ver outros dados da obra, como progresso físico ou informações do cadastro, posso buscar. Gostaria de consultar mais alguma informação?",
+      "data": "16/12 10:44",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 234,
+      "empresa": "LARS Locações",
+      "pergunta": "Orientações sobre como fazer lançamentos financeiros e outras tmb posso consultar com vc?",
+      "resposta": "Você pode sim! Consigo te orientar sobre como fazer lançamentos financeiros e diversas outras tarefas no Obra Prima. Veja as principais formas de lançar um financeiro:\n\n1. Pelo WhatsApp com o Registra.IA:\n- Envie uma foto, arquivo, print ou áudio para o WhatsApp do Registra.IA.\n- O sistema identifica e preenche o pré-lançamento.\n- Confirme os dados e o pré-lançamento é criado com anexo.\n- Depois, continue no web para transformar em Documento a Pagar.\nPasso a passo completo: https://ajuda.obrapri",
+      "data": "16/12 08:58",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 232,
+      "empresa": "LARS Locações",
+      "pergunta": "Não, so precisava de conhecer as suas funções",
+      "resposta": "Perfeito! Sempre que quiser informações ou análises sobre obras, orçamentos, financeiro, compras, RDO, estoque, mão de obra, aprovações, galeria, DRE, ou tirar dúvidas do uso do Obra Prima, é só pedir. Estou à disposição para facilitar sua gestão de obras. Em que mais posso ajudar?",
+      "data": "16/12 08:57",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 230,
+      "empresa": "LARS Locações",
+      "pergunta": "Me dê um exemplo pratico. Em compras por exemplo",
+      "resposta": "Um exemplo prático: você pode pedir \"Qual o histórico de preço do cimento comprado na obra Residencial Alpha este ano?\" ou \"Me mostre as ordens de compra pendentes da obra Edifício Sol\". \n\nCom isso, consigo te trazer dados como: últimas compras de um insumo, cotações, contratos, lista de solicitações ou o valor gasto por fornecedor em cada obra.\n\nQuer consultar algo específico de compras agora?",
+      "data": "16/12 08:37",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 228,
+      "empresa": "LARS Locações",
+      "pergunta": "Primo, quais as suas funções aqui?",
+      "resposta": "Sou o Primo IA, assistente do Obra Prima, sistema para gestão de obras. Ajudo você a consultar e analisar dados das áreas de obras, orçamento, financeiro, compras, diário de obra (RDO), estoque, mão de obra, apropriação, aprovações, galeria, DRE, relatórios e dúvidas sobre o uso do sistema.\n\nEm que posso ajudar?",
+      "data": "16/12 08:36",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 226,
+      "empresa": "Allianz Construção",
+      "pergunta": "Agnaldo Jose",
+      "resposta": "Não é possível gerar um relatório de apropriações financeiras por funcionário aqui. Porém, posso informar em quais obras Agnaldo Jose esteve alocado neste ano e os períodos em que trabalhou em cada uma delas. Gostaria desses detalhes?",
+      "data": "15/12 18:01",
+      "atendido": false,
+      "sugestao": "Aprimorar a resposta para incluir dados diretos, sem reformulação necessária pelo usuário"
+    },
+    {
+      "id": 224,
+      "empresa": "Allianz Construção",
+      "pergunta": "Consigo um relatorio por funcionario do ano todos, onde aparece as apropriações das obras onde foram locados?",
+      "resposta": "No momento, não há um relatório que consolide as apropriações de todas as obras para todos os funcionários do ano em um único documento no Obra Prima. Os relatórios do sistema são por obra, não por funcionário de forma consolidada.\n\nSe quiser, posso gerar um relatório detalhado da apropriação para um funcionário em uma obra específica ou para uma obra inteira mostrando as equipes e as apropriações de mão de obra. Posso ajudar com um desses? Se sim, informe o nome do funcionário ou da obra.",
+      "data": "15/12 18:00",
+      "atendido": false,
+      "sugestao": "Aprimorar a resposta para incluir dados diretos, sem reformulação necessária pelo usuário"
+    },
+    {
+      "id": 222,
+      "empresa": "AC CON Construções",
+      "pergunta": "COMO coloco na dependencia um espaco de dias, por exemplo. 1.3 + 4 dias",
+      "resposta": "Não encontrei nenhuma instrução na central de ajuda do Obra Prima sobre como incluir dependência com espaço adicional de dias, como \"1.3 + 4 dias\", diretamente no cronograma ou nas dependências.\n\nSe precisar de mais informações sobre cadastro de feriados ou cálculos de horas em mão de obra, posso ajudar! Deseja uma orientação nesses pontos?",
+      "data": "15/12 17:58",
+      "atendido": false,
+      "sugestao": "Enriquecer a base de conhecimento com documentação sobre: \"COMO coloco na dependencia um espaco de dias, por exemplo. 1.3 + 4 dia\""
+    },
+    {
+      "id": 220,
+      "empresa": "Grupo GS",
+      "pergunta": "Consegue puxar 3x pdfs de notas fiscais anexados em compras da obra CEF?",
+      "resposta": "Só consigo ajudar com assuntos do Obra Prima e com o uso do sistema. Em que posso ajudar?",
+      "data": "15/12 14:43",
+      "atendido": false,
+      "sugestao": "Adicionar capacidade de leitura e extração de dados de PDFs, imagens e prints enviados pelo usuário"
+    },
+    {
+      "id": 218,
+      "empresa": "TEZA Engenharia",
+      "pergunta": "preciso de um relatorio por obra, onde me mostre qual a ferramenta que esta locada para cada obra quando iniciou e quando finalizou.",
+      "resposta": "O Primo IA não tem acesso à listagem de ferramentas locadas por obra, nem às datas de início e fim da locação ou ao nome de cada item locado.\n\nSe quiser, posso consultar informações de compras: itens adquiridos, histórico de preços ou principais fornecedores. Gostaria de algum desses dados?",
+      "data": "15/12 12:02",
+      "atendido": false,
+      "sugestao": "Integrar módulo de controle de ferramentas, locações e equipamentos com datas de início/fim por obra"
+    },
+    {
+      "id": 216,
+      "empresa": "TEZA Engenharia",
+      "pergunta": "quero separado por obra.",
+      "resposta": "O sistema não mostra direto um comparativo dos gastos em ferramentas, locações, escoras e equipamentos elétricos agrupados por obra. Ele apresenta o gasto total por obra ou o detalhamento por categoria dentro de uma obra específica.\n\nVeja o total acumulado nas cinco obras com maiores gastos:\n\n1. 2024-01 - CO - Pedro Ivo: R$ 4.959.160,47\n2. 2024-04 - RE Dyogo Crosara Aldeia: R$ 2.943.271,68\n3. 2023-10 - CO - Pedro Paulo: R$ 2.812.102,00\n4. 2024-02 - CO - Carlos e Maires: R$ 2.127.295,14\n5. 2024-0",
+      "data": "15/12 10:35",
+      "atendido": false,
+      "sugestao": "Ampliar a integração para que o assistente acesse: quero separado por obra."
+    },
+    {
+      "id": 198,
+      "empresa": "TEZA Engenharia",
+      "pergunta": "Bom dia, preciso de um dashboard referente as locações de ferramentas, escoras e quipamentos eletricos.",
+      "resposta": "Bom dia!\n\n- Não foi possível obter o panorama geral das obras neste momento. Se quiser, posso tentar novamente ou consultar fichas específicas.\n- Gastos acumulados em todas as obras:\n  - Ferramentas: **R$ 626.843,70**\n  - Locações: **R$ 1.383.372,37**\n  - Material/elétricos: **R$ 2.770.085,91**\n  - Total dessas categorias: **R$ 4.780.302,00**\n- O plano contratado pela sua empresa não inclui o estoque.\n\nO gráfico abaixo mostra o comparativo de gastos entre as maiores categorias, com destaque para",
+      "data": "15/12 09:45",
+      "atendido": false,
+      "sugestao": "Integrar módulo de controle de ferramentas, locações e equipamentos com datas de início/fim por obra"
+    },
+    {
+      "id": 172,
+      "empresa": "GIGLIO Engenharia",
+      "pergunta": "existem mas marcadas como inativas",
+      "resposta": "O Primo IA não mostra a quantidade orçada de itens específicos (como metros de tubos) nas obras, nem lista quantitativos de insumos. Só é possível ver dados consolidados, como status, avanço físico e valores totais.\n\nPosso trazer um panorama das obras inativas, com os dados disponíveis. Gostaria de ver esse resumo?",
+      "data": "10/12 17:14",
+      "atendido": false,
+      "sugestao": "Ampliar a integração para que o assistente acesse: existem mas marcadas como inativas"
+    },
+    {
+      "id": 170,
+      "empresa": "GIGLIO Engenharia",
+      "pergunta": "não da para ver quantos metros foram orçados então? apenas nas obras marcadas como finalizadas?",
+      "resposta": "No momento, não há obras marcadas como finalizadas no sistema. Por isso, não é possível consultar a quantidade orçada de metros de tubos nessas obras.\n\nSe quiser, posso verificar para obras em outras situações (como em andamento ou todas as obras). Deseja consultar para obras em outra situação?",
+      "data": "10/12 17:13",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 168,
+      "empresa": "GIGLIO Engenharia",
+      "pergunta": "é possível ver, quantos metros totais de tubos, foram usadas nas obras marcadas como \"finaalizadas\"?",
+      "resposta": "Não é possível ver o consumo total em metros de tubos nas obras finalizadas, pois o sistema não traz esse dado diretamente.\n\nPosso mostrar, se quiser, o valor total comprado de tubos (por valor e quantidade) ou os materiais mais comprados nessas obras. Gostaria de ver quanto foi comprado em tubos nas obras finalizadas?",
+      "data": "10/12 17:13",
+      "atendido": false,
+      "sugestao": "Aprimorar a resposta para incluir dados diretos, sem reformulação necessária pelo usuário"
+    },
+    {
+      "id": 166,
+      "empresa": "Parque Engenharia",
+      "pergunta": "gostaria de saber o banco e a data prevista para o recebimento",
+      "resposta": "A última receita prevista a receber da empresa Parque Engenharia é de R$ 0,02, já está em atraso e está vinculada ao setor \"Administrativo\". No momento, não há receitas previstas a vencer.\n\nO sistema não mostra direto o banco nem a data prevista dessas receitas sem entrar no detalhe das parcelas. Se quiser, posso listar todas as receitas em atraso da empresa, mostrando a data prevista e, quando disponível, o banco relacionado a cada uma. Deseja ver essa lista?",
+      "data": "10/12 15:37",
+      "atendido": false,
+      "sugestao": "Ampliar a integração para que o assistente acesse: gostaria de saber o banco e a data prevista para o recebimento"
+    },
+    {
+      "id": 164,
+      "empresa": "Parque Engenharia",
+      "pergunta": "qual a ultima receita da empresa Parque Engenharia?",
+      "resposta": "A última receita da empresa Parque Engenharia foi de R$ 184.623,73 em créditos entre 01/12/2026 e hoje.\n\nSe deseja saber de onde vieram esses valores ou ver o extrato detalhado de algum banco, posso trazer! Quer detalhar algum ponto?",
+      "data": "10/12 15:36",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 162,
+      "empresa": "Parque Engenharia",
+      "pergunta": "como esta o resultado da obra ABAEA?",
+      "resposta": "A obra ABAEA apresenta o seguinte resultado financeiro acumulado:\n\n- Receita realizada: R$ 1.672.239,93\n- Despesa realizada: R$ 449.896,37\n- Resultado realizado (lucro): R$ 1.222.343,56\n- Margem: 73,1%\n- Resultado previsto: R$ 777.506,12\n\nA obra está dando lucro, com um excelente resultado realizado até o momento.\n\nSe quiser o fluxo de caixa detalhado mês a mês, posso trazer. Deseja consultar?",
+      "data": "10/12 15:33",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 160,
+      "empresa": "Silveira Construções",
+      "pergunta": "Custos administrativos da empresa silveira Construcoes",
+      "resposta": "Os custos administrativos são apurados no Obra Prima por cada obra individualmente, não pelo total da empresa. \n\nSe quiser, posso detalhar os custos apropriados (incluindo os administrativos) de alguma obra específica da Silveira Construções. Por favor, informe o nome da obra que deseja consultar!",
+      "data": "10/12 14:12",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 158,
+      "empresa": "Silveira Construções",
+      "pergunta": "Me dá o total de gastos administrativos pagos entre 01/11/2026 a 30/11/2026",
+      "resposta": "No período de 01/11/2026 a 30/11/2026, não houve nenhum valor pago registrado na conta Gastos Administrativos.\n\nSe quiser detalhar por outra conta, consultar outro período ou buscar o valor previsto, posso verificar. Deseja consultar outro dado?",
+      "data": "10/12 14:11",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 156,
+      "empresa": "Silveira Construções",
+      "pergunta": "Quero que você me envie o relatório de espelho de faturamento mensal referente a novembro de 2026 da Casa Prima 2026",
+      "resposta": "O relatório de espelho de faturamento mensal não está disponível no Primo IA. No momento, os tipos de relatório que posso gerar para a obra CASA PRIMA 2026 são: medição (avanço físico), financeiro (contas a pagar/receber), custo (previsto x realizado) e geral (todos os anteriores juntos).\n\nPor favor, me informe qual desses tipos você deseja para novembro de 2026.",
+      "data": "10/12 12:00",
+      "atendido": false,
+      "sugestao": "Adicionar relatório de espelho de faturamento mensal ao Primo IA"
+    },
+    {
+      "id": 154,
+      "empresa": "Silveira Construções",
+      "pergunta": "Veja se existe da obra casa Aya",
+      "resposta": "Na obra OBRA CASA AYA, existem as seguintes ordens de compra em aberto hoje:\n\n1. OC 004477 — C. DA SILVA NERES COMERCIO DE MATERIAIS PARA CONSTRUÇÃO LTDA\n   - Situação: Gerada\n   - Valor: R$ 2.650,00\n\n2. OC 004476 — L F CARVALHO DE OLIVEIRA\n   - Situação: Gerada\n   - Valor: R$ 572,00\n\nEssas ordens ainda estão apenas \"Geradas\" (em aberto).\n\nDeseja o detalhamento de alguma dessas OCs ou consultar ordens já recebidas?",
+      "data": "10/12 11:59",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 152,
+      "empresa": "Silveira Construções",
+      "pergunta": "De todas as obras. Quero uma busca geral",
+      "resposta": "No momento, não é possível listar ordens de compra em aberto de todas as obras ao mesmo tempo — só dá para consultar as ordens de uma obra por vez.\n\nSe quiser, posso trazer as ordens de compra em aberto de uma obra específica. Qual obra deseja consultar?",
+      "data": "10/12 11:59",
+      "atendido": false,
+      "sugestao": "Adicionar suporte a consultas consolidadas multi-obra para visão gerencial completa"
+    },
+    {
+      "id": 150,
+      "empresa": "Silveira Construções",
+      "pergunta": "Veja para mim se existe alguma ordem de compra em aberta na data de hoje",
+      "resposta": "Não há ordens de compra em aberto hoje para a obra OBRA COMERCIAL WR. Todas as ordens de compra estão com a situação \"Recebida\", ou seja, totalmente recebidas.\n\nSe quiser consultar ordens em outra situação ou de datas anteriores, posso buscar para você. Deseja ver o histórico completo das OCs dessa obra?",
+      "data": "10/12 11:58",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 148,
+      "empresa": "Silveira Construções",
+      "pergunta": "Está dentro da fase Loja",
+      "resposta": "O detalhamento dos itens e composições dentro da fase \"Loja\" da obra OBRA COMERCIAL WR, inclusive o valor exato destinado à administração local de obra, não é fornecido por nenhuma ferramenta do Primo IA neste momento. Só tenho acesso ao valor global da fase, que é de R$ 507.661,24.\n\nPara saber o custo de administração local exatamente, é preciso consultar o sistema de orçamento ou a planilha detalhada da obra.\n\nSe quiser, posso trazer a curva ABC dos insumos para ajudar na identificação dos cus",
+      "data": "10/12 11:57",
+      "atendido": false,
+      "sugestao": "Expor dados mais granulares: composições e itens detalhados por fase de orçamento"
+    },
+    {
+      "id": 146,
+      "empresa": "Silveira Construções",
+      "pergunta": "Obra WR",
+      "resposta": "No orçamento analítico da obra OBRA COMERCIAL WR, não há uma fase cadastrada com o nome \"Taxa de administração local de obra\". As fases orçadas são:\n\n- Serviços Preliminares: R$ 11.516,67\n- Muro de Arrimo e Muro de Divisa: R$ 65.117,21\n- Loja: R$ 507.661,24\n\nSe a taxa de administração local de obra estiver dentro de alguma composição dessas fases, é preciso ver o detalhamento dos itens.\n\nPosso trazer a Curva ABC dos insumos da obra ou orientar como encontrar esse valor detalhado nas composições.",
+      "data": "10/12 11:57",
+      "atendido": false,
+      "sugestao": "Expor dados mais granulares: composições e itens detalhados por fase de orçamento"
+    },
+    {
+      "id": 144,
+      "empresa": "Silveira Construções",
+      "pergunta": "Primo veja qual o custo total considerado no orçamento analicito da Welica Rocha, referente a taxa de administração local de obra.",
+      "resposta": "Não encontrei nenhuma obra chamada \"Welica Rocha\" cadastrada entre as suas obras. Por favor, confira se o nome está correto ou envie parte do nome como aparece no sistema para que eu possa localizar a obra certa e trazer o custo referente à taxa de administração local de obra no orçamento analítico.",
+      "data": "10/12 11:57",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 142,
+      "empresa": "Silveira Construções",
+      "pergunta": "Fala primo. Joia?",
+      "resposta": "Oi! Eu sou o Primo IA, assistente do Obra Prima, pronto para ajudar com suas dúvidas sobre obras, orçamento, financeiro, compras, RDO, estoque, mão de obra, apropriação, aprovações, galeria, DRE, relatórios e mais.\n\nEm que posso ajudar hoje?",
+      "data": "10/12 11:55",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 140,
+      "empresa": "Grupo PGO",
+      "pergunta": "Consegue me orientar como tirar o envio de emails pra notificação de compras? Chega pra todo mundo",
+      "resposta": "No Obra Prima, não há uma configuração central para desativar o envio de e-mails de notificação de compras para todos os usuários de uma só vez.\n\nCada usuário precisa ajustar sua própria preferência assim:\n1. Clique na flecha ao lado do seu nome.\n2. Selecione “Dados do usuário”.\n3. Na seção “Preferências”, desmarque “Receber e-mails com notificações do sistema”.\n4. Clique em “Salvar”.\n\nO passo a passo completo está aqui: https://ajuda.obraprima.eng.br/configuracoes/configuracoes-da-empresa/edita",
+      "data": "10/12 10:59",
+      "atendido": false,
+      "sugestao": "Adicionar configuração ao sistema: \"Consegue me orientar como tirar o envio de emails pra notifi\""
+    },
+    {
+      "id": 138,
+      "empresa": "Grupo PGO",
+      "pergunta": "por enquanto não",
+      "resposta": "Ok! Se precisar de mais detalhes sobre as contas do Administrativo, fluxo de caixa ou qualquer outro dado financeiro, é só pedir. Como posso ajudar agora?",
+      "data": "10/12 10:58",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 136,
+      "empresa": "Grupo PGO",
+      "pergunta": "liste",
+      "resposta": "Segue a lista das contas a pagar em atraso (mais antigas) do centro de custo ou obra Administrativo:\n\n1. Daniele Amaro Galhardo — R$ 640,00 — venc. 20/08/2026 — 112 dias em atraso\n2. Tiago Melquisedeque — R$ 1.442,69 — venc. 05/10/2026 — 66 dias\n3. Ronaldo da Encarnação — R$ 1.442,69 — venc. 05/10/2026 — 66 dias\n4. Daniele Amaro Galhardo — R$ 1.442,69 — venc. 05/10/2026 — 66 dias\n5. Tiago Melquisedeque — R$ 1.442,69 — venc. 05/11/2026 — 35 dias\n6. Ronaldo da Encarnação — R$ 1.442,69 — venc. 05/1",
+      "data": "10/12 10:56",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 134,
+      "empresa": "Grupo PGO",
+      "pergunta": "Contas a pagar do Centro de custo Administrativo, obra Administrativo",
+      "resposta": "No centro de custo ou obra \"Administrativo\", há as seguintes contas a pagar em aberto:\n\n- Em atraso: 15 parcelas, totalizando R$ 17.962,87\n- A vencer: 31 parcelas, totalizando R$ 35.323,49\n- Total em aberto: 46 parcelas, somando R$ 53.286,36\n\nA maioria das parcelas ainda está a vencer, mas há valores já vencidos.\n\nQuer ver os detalhes das 50 parcelas em atraso mais antigas do \"Administrativo\"?",
+      "data": "10/12 10:56",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 132,
+      "empresa": "GIGLIO Engenharia",
+      "pergunta": "Olá primo, o que você pode fazer?",
+      "resposta": "Olá! Eu sou o Primo IA, o assistente do Obra Prima. Posso ajudar com informações e análises sobre obras, orçamento, financeiro, compras, diário de obra (RDO), estoque, mão de obra, apropriação, aprovações, galeria de arquivos, DRE, relatórios e dúvidas sobre como usar o sistema.\n\nEm que posso ajudar?",
+      "data": "10/12 10:52",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 130,
+      "empresa": "Grupo PGO",
+      "pergunta": "o que temos em aberto pro Administrativo?",
+      "resposta": "No momento, não consigo detalhar todas as contas a pagar em aberto especificamente para o centro de custo \"Administrativo\" da obra 01. OB_GE_103 - VILLAGGIO_GV PARTICIPAÇÕES.\n\nO que posso trazer:\n- O total a pagar em aberto da obra (por situação: a vencer, em atraso, liquidado).\n- A lista de contas em atraso na obra (com fornecedor, documento, valor, vencimento e dias de atraso).\n- O resultado financeiro consolidado da obra.\n- O fluxo de caixa previsto e realizado.\n\nVocê prefere visualizar o tot",
+      "data": "10/12 10:43",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 128,
+      "empresa": "Grupo PGO",
+      "pergunta": "Gere um pdf do contas a pagar em atraso",
+      "resposta": "O relatório financeiro da obra 01. OB_GE_103 - VILLAGGIO_GV PARTICIPAÇÕES foi gerado, trazendo:\n\n- Contas a pagar em atraso, detalhadas por fornecedor, número e descrição do documento, valor, vencimento e dias de atraso.\n- Gráficos e tabelas com todas as informações para análise.\n- Contas a receber da obra.\n\nPara exportar em PDF, utilize o botão de exportação disponível no próprio painel do relatório no chat.\n\nSe quiser filtrar as contas a pagar em atraso por fornecedor ou período, posso gerar u",
+      "data": "10/12 10:40",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 126,
+      "empresa": "Grupo PGO",
+      "pergunta": "só em atraso",
+      "resposta": "Segue a lista das contas a pagar em atraso da obra 01. OB_GE_103 - VILLAGGIO_GV PARTICIPAÇÕES:\n\n1. PIATÃ BORRACHAS E FERRAMENTAS LTDA – Documento 209306, venc. 15/09/2026 (86 dias de atraso): R$ 186\n2. MARCOS ROBERTO DE MORAIS – Documento não informado, venc. 05/11/2026 (35 dias): R$ 100\n3. KIMETAIS – Documento 92997, venc. 07/11/2026 (33 dias): R$ 2.277,87\n4. COPICAL – Documento 788747, venc. 10/11/2026 (30 dias): R$ 518,69\n5. COPICAL – Documento 257234, venc. 10/11/2026 (30 dias): R$ 57,33\n6. ",
+      "data": "10/12 10:40",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 124,
+      "empresa": "Grupo PGO",
+      "pergunta": "me de a lista dos documentos financeiros",
+      "resposta": "No momento, não é possível listar diretamente todos os documentos financeiros em aberto (contas a pagar) com número, fornecedor, valor, vencimento e descrição de uma vez só para a obra 01. OB_GE_103 - VILLAGGIO_GV PARTICIPAÇÕES.\n\nConsigo te mostrar:\n- A lista das contas a pagar em atraso (vencidas e ainda não pagas), com fornecedor, documento, vencimento e valor.\n- O resumo das contas a pagar (totais em atraso, a vencer e liquidado).\n\nQual dessas opções você deseja visualizar?",
+      "data": "10/12 10:39",
+      "atendido": false,
+      "sugestao": "Aprimorar a resposta para incluir dados diretos, sem reformulação necessária pelo usuário"
+    }
+  ],
+  "promptStats": {
+    "total": 68,
+    "atendidos": 50,
+    "limitacoes": 18
+  }
+}
