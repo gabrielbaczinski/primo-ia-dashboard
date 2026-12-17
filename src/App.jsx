@@ -1,6 +1,5 @@
 import { useState } from 'react'
 import dump from './data/dump.json'
-import { responseData } from './data/data.js'
 import {
   BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip,
   ResponsiveContainer, Cell, PieChart, Pie
@@ -50,7 +49,7 @@ const genTime = dump.generatedAt
   ? new Date(dump.generatedAt).toLocaleString('pt-BR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' })
   : ''
 
-// ── Custom Tooltip for Daily Chart ──────────────────────────────
+// ── Custom Tooltip ───────────────────────────────────────────────
 function DailyTooltip({ active, payload }) {
   if (!active || !payload?.length) return null
   const day = dump.dailyData.find(d => d.date === payload[0]?.payload?.date)
@@ -107,17 +106,17 @@ function DailyChart() {
     <div className="card">
       <div className="card-title">
         Uso por Dia
-        <span style={{ fontSize: 11, color: 'var(--text-muted)', fontWeight: 400 }}>Passe o mouse para ver por empresa</span>
+        <span className="card-hint">passe o mouse para ver por empresa</span>
       </div>
-      <ResponsiveContainer width="100%" height={220}>
-        <BarChart data={chartData} barSize={48}>
-          <CartesianGrid strokeDasharray="3 3" stroke="#222" vertical={false} />
-          <XAxis dataKey="date" tickFormatter={formatDayShort} tick={{ fill: '#6b7280', fontSize: 12 }} axisLine={false} tickLine={false} />
-          <YAxis tickFormatter={v => v >= 1000 ? `${(v / 1000).toFixed(0)}k` : v} tick={{ fill: '#6b7280', fontSize: 11 }} axisLine={false} tickLine={false} width={40} />
-          <Tooltip content={<DailyTooltip />} cursor={{ fill: 'rgba(255,255,255,0.03)' }} />
-          <Bar dataKey="tokens" radius={[4, 4, 0, 0]}>
+      <ResponsiveContainer width="100%" height={224}>
+        <BarChart data={chartData} barSize={40} barGap={4}>
+          <CartesianGrid strokeDasharray="2 4" stroke="var(--border)" vertical={false} />
+          <XAxis dataKey="date" tickFormatter={formatDayShort} tick={{ fill: 'var(--text-muted)', fontSize: 12 }} axisLine={false} tickLine={false} dy={6} />
+          <YAxis tickFormatter={v => v >= 1000 ? `${(v / 1000).toFixed(0)}k` : v} tick={{ fill: 'var(--text-muted)', fontSize: 11 }} axisLine={false} tickLine={false} width={36} />
+          <Tooltip content={<DailyTooltip />} cursor={{ fill: 'rgba(255,255,255,0.025)' }} />
+          <Bar dataKey="tokens">
             {chartData.map((entry) => (
-              <Cell key={entry.date} fill={entry.tokens === maxTokens ? '#3b82f6' : '#374151'} />
+              <Cell key={entry.date} fill={entry.tokens === maxTokens ? '#3b82f6' : '#2d3748'} />
             ))}
           </Bar>
         </BarChart>
@@ -134,16 +133,16 @@ function ResponseRateChart() {
     { name: 'Limitação', value: dump.promptStats?.limitacoes || 0, color: '#ef4444' },
   ]
   return (
-    <div className="card" style={{ display: 'flex', flexDirection: 'column' }}>
-      <div className="card-title">Taxa de Atendimento — Prompts</div>
-      <div style={{ display: 'flex', alignItems: 'center', gap: 24, flex: 1 }}>
-        <ResponsiveContainer width={140} height={140}>
+    <div className="card card-flex">
+      <div className="card-title">Taxa de Atendimento</div>
+      <div className="rate-chart-inner">
+        <ResponsiveContainer width={128} height={128}>
           <PieChart>
-            <Pie data={pie} cx="50%" cy="50%" innerRadius={42} outerRadius={64} dataKey="value" startAngle={90} endAngle={-270}>
-              {pie.map((entry) => <Cell key={entry.name} fill={entry.color} opacity={0.85} />)}
+            <Pie data={pie} cx="50%" cy="50%" innerRadius={38} outerRadius={60} dataKey="value" startAngle={90} endAngle={-270}>
+              {pie.map((entry) => <Cell key={entry.name} fill={entry.color} opacity={0.9} />)}
             </Pie>
-            <text x="50%" y="45%" textAnchor="middle" fill="#f5f5f5" fontSize={18} fontWeight={700}>{answered}%</text>
-            <text x="50%" y="62%" textAnchor="middle" fill="#6b7280" fontSize={10}>atendido</text>
+            <text x="50%" y="46%" textAnchor="middle" fill="#f2f2f2" fontSize={20} fontWeight={700}>{answered}%</text>
+            <text x="50%" y="64%" textAnchor="middle" fill="#6b6b6b" fontSize={11}>atendido</text>
           </PieChart>
         </ResponsiveContainer>
         <div className="response-legend">
@@ -155,9 +154,7 @@ function ResponseRateChart() {
               <span className="legend-pct">{Math.round((r.value / Math.max(dump.promptStats?.total, 1)) * 100)}%</span>
             </div>
           ))}
-          <div style={{ fontSize: 10, color: 'var(--text-muted)', marginTop: 4 }}>
-            {dump.promptStats?.total} perguntas · últimos 7 dias
-          </div>
+          <div className="legend-footer">{dump.promptStats?.total} perguntas · últimos 7 dias</div>
         </div>
       </div>
     </div>
@@ -174,6 +171,7 @@ function TokenRanking() {
       <div>
         {companies.map((c, i) => (
           <div className="ranking-row" key={c.name}>
+            <div className="ranking-num">{i + 1}</div>
             <div className={`ranking-name${i === 0 ? ' top' : ''}`} title={c.name}>
               {SHORT_NAME[c.name] || c.name}
             </div>
@@ -195,11 +193,10 @@ function DayBreakdown() {
   const toggle = (date) => setOpen(prev => ({ ...prev, [date]: !prev[date] }))
 
   return (
-    <div>
+    <div className="day-breakdown">
       {[...dump.dailyData].reverse().map(day => {
         const isOpen = !!open[day.date]
         const maxComp = day.companies[0]?.tokens || 1
-        const shortDate = formatDayShort(day.date)
         return (
           <div className="day-card" key={day.date}>
             <div className="day-card-header" onClick={() => toggle(day.date)}>
@@ -215,7 +212,7 @@ function DayBreakdown() {
                   <div className="day-stat-val">{day.companies.length}</div>
                   <div className="day-stat-label">empresas</div>
                 </div>
-                <span className={`chevron${isOpen ? ' open' : ''}`}>▼</span>
+                <span className={`chevron${isOpen ? ' open' : ''}`}>▾</span>
               </div>
             </div>
             {isOpen && (
@@ -223,7 +220,7 @@ function DayBreakdown() {
                 {day.companies.map((c, i) => (
                   <div className="company-bar-row" key={c.name}>
                     <div className={`company-bar-name${i === 0 ? ' lead' : ''}`}>{c.name}</div>
-                    <div className="bar-track" style={{ height: 6 }}>
+                    <div className="bar-track" style={{ height: 5 }}>
                       <div className={`bar-fill${i === 0 ? ' top' : ''}`} style={{ width: `${(c.tokens / maxComp) * 100}%` }} />
                     </div>
                     <div className="company-bar-tokens">{fmt(c.tokens)}</div>
@@ -239,7 +236,7 @@ function DayBreakdown() {
   )
 }
 
-// ── Prompts Section ──────────────────────────────────────────────
+// ── Search highlight ─────────────────────────────────────────────
 function highlight(text, term) {
   if (!term) return text
   const idx = text.toLowerCase().indexOf(term.toLowerCase())
@@ -253,6 +250,7 @@ function highlight(text, term) {
   )
 }
 
+// ── Prompts Section ──────────────────────────────────────────────
 function PromptsSection() {
   const [filter, setFilter] = useState('todos')
   const [search, setSearch] = useState('')
@@ -294,7 +292,7 @@ function PromptsSection() {
           />
           {search && <button className="search-clear" onClick={() => setSearch('')}>×</button>}
         </div>
-        <span className="last-update">Dump gerado em {genTime}</span>
+        <span className="last-update">Atualizado em {genTime}</span>
       </div>
 
       <div className="prompts-toolbar">
@@ -332,7 +330,7 @@ function PromptsSection() {
 
       <div className="prompts-list">
         {filtered.length === 0 && (
-          <div className="prompts-empty">Nenhum prompt encontrado para os filtros selecionados.</div>
+          <div className="prompts-empty">Nenhum prompt encontrado.</div>
         )}
         {filtered.map(p => (
           <div key={p.id} className={`prompt-card${p.atendido ? '' : ' limitacao'}`}>
@@ -343,15 +341,12 @@ function PromptsSection() {
               </span>
               <span className="prompt-date">{p.data}</span>
             </div>
-
             <div className="prompt-text">"{highlight(p.pergunta, search)}"</div>
-
             {p.resposta && (
               <div className="prompt-response">
-                {highlight(p.resposta.length > 220 ? p.resposta.slice(0, 220) + '…' : p.resposta, search)}
+                {highlight(p.resposta.length > 240 ? p.resposta.slice(0, 240) + '…' : p.resposta, search)}
               </div>
             )}
-
             {!p.atendido && p.sugestao && (
               <div className="prompt-sugestao">
                 <span className="sugestao-label">Sugestão de melhoria</span>
@@ -369,14 +364,16 @@ function PromptsSection() {
 export default function App() {
   return (
     <div className="page">
-      <div className="header">
+      <header className="header">
         <div className="header-left">
           <div className="header-eyebrow">Obra Prima · Primo IA</div>
           <h1>Dashboard de Uso</h1>
-          <div className="header-sub">Dump gerado em {genTime} · últimos 30 dias</div>
+          <div className="header-sub">Atualizado em {genTime} · últimos 30 dias</div>
         </div>
-        <div className="header-badge">Dezembro 2026</div>
-      </div>
+        <div className="header-right">
+          <div className="header-badge">Dezembro 2026</div>
+        </div>
+      </header>
 
       <KPISection />
 
