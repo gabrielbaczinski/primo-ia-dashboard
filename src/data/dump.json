@@ -1,115 +1,127 @@
 {
-  "generatedAt": "2026-12-17T14:08:59.448Z",
+  "generatedAt": "2026-12-17T19:16:25.843Z",
   "kpis": {
-    "totalTokens": 1121031,
-    "companies": 18,
+    "totalTokens": 1320445,
+    "companies": 20,
     "daysWithUsage": 4,
     "primeiroDia": "2026-12-10T00:00:00-03:00",
     "ultimoDia": "2026-12-17T00:00:00-03:00",
-    "fullResponseRate": 75
+    "fullResponseRate": 82
   },
   "companies": [
     {
       "name": "Grupo PGO",
       "rawName": "Grupo PGO - Propósito Gestão de Obras",
       "tokens": 244855,
-      "pct": "21.8"
+      "pct": "18.5"
+    },
+    {
+      "name": "RODCON",
+      "rawName": "RODCON SERVICOS UNIPESSOAL LTDA",
+      "tokens": 206431,
+      "pct": "15.6"
     },
     {
       "name": "Silveira Construções",
       "rawName": "SILVEIRA CONSTRUÇÕES E EMPREENDIMENTOS LTDA",
       "tokens": 172768,
-      "pct": "15.4"
-    },
-    {
-      "name": "RODCON",
-      "rawName": "RODCON SERVICOS UNIPESSOAL LTDA",
-      "tokens": 109844,
-      "pct": "9.8"
+      "pct": "13.1"
     },
     {
       "name": "CE Nossa Engenharia",
       "rawName": "CE - NOSSA ENGENHARIA E SERVICOS LTDA",
       "tokens": 109582,
-      "pct": "9.8"
+      "pct": "8.3"
     },
     {
       "name": "Monte Engenharia",
       "rawName": "Monte Engenharia Ltda",
       "tokens": 102348,
-      "pct": "9.1"
+      "pct": "7.8"
+    },
+    {
+      "name": "W&W Engenharia",
+      "rawName": "W&W Engenharia Ltda",
+      "tokens": 92386,
+      "pct": "7.0"
     },
     {
       "name": "Parque Engenharia",
       "rawName": "PARQUE ENGENHARIA E CONSTRUCAO LTDA",
       "tokens": 55736,
-      "pct": "5.0"
+      "pct": "4.2"
     },
     {
       "name": "Prista Construtora",
       "rawName": "Prista Construtora Ltda",
       "tokens": 53603,
-      "pct": "4.8"
+      "pct": "4.1"
     },
     {
       "name": "TEZA Engenharia",
       "rawName": "TEZA ENGENHARIA E CONSTRUÇÕES LTDA",
       "tokens": 53483,
-      "pct": "4.8"
+      "pct": "4.1"
     },
     {
       "name": "GIGLIO Engenharia",
       "rawName": "GIGLIO ENGENHARIA LTDA",
       "tokens": 47595,
-      "pct": "4.2"
+      "pct": "3.6"
     },
     {
       "name": "LARS Locações",
       "rawName": "LARS LOCACOES E ENGENHARIA LTDA",
       "tokens": 31939,
-      "pct": "2.8"
+      "pct": "2.4"
     },
     {
       "name": "Torrent Construções",
       "rawName": "TORRENT CONSTRUÇÕES LTDA",
       "tokens": 30123,
-      "pct": "2.7"
+      "pct": "2.3"
     },
     {
       "name": "Roxia Engenharia",
       "rawName": "Roxia Engenharia",
       "tokens": 21306,
-      "pct": "1.9"
+      "pct": "1.6"
     },
     {
       "name": "IL Azevedo Eng.",
       "rawName": "I L AZEVEDO ENGENHARIA - RIO GRANDE DO NORTE",
       "tokens": 21239,
-      "pct": "1.9"
+      "pct": "1.6"
     },
     {
       "name": "Soluções Engenharia",
       "rawName": "SOLUÇÕES ENG. E CONS. EM PROJ. E CONVÊNIOS LTDA",
       "tokens": 20738,
-      "pct": "1.8"
+      "pct": "1.6"
     },
     {
       "name": "Allianz Construção",
       "rawName": "Allianz Construção de Obras Ltda",
       "tokens": 16105,
-      "pct": "1.4"
+      "pct": "1.2"
     },
     {
       "name": "AC CON Construções",
       "rawName": "AC CON Construções Ltda",
       "tokens": 14298,
-      "pct": "1.3"
+      "pct": "1.1"
     },
     {
       "name": "Delta T Manutenção",
       "rawName": "Delta T Manutencao Ltda",
       "tokens": 10446,
-      "pct": "0.9"
+      "pct": "0.8"
+    },
+    {
+      "name": "Umapei Construtora",
+      "rawName": "Umapei Construtora LTDA",
+      "tokens": 10441,
+      "pct": "0.8"
     },
     {
       "name": "Grupo GS",
@@ -202,7 +214,11 @@
       "companies": [
         {
           "name": "RODCON",
-          "tokens": 109844
+          "tokens": 206431
+        },
+        {
+          "name": "W&W Engenharia",
+          "tokens": 92386
         },
         {
           "name": "Roxia Engenharia",
@@ -215,12 +231,115 @@
         {
           "name": "CE Nossa Engenharia",
           "tokens": 18380
+        },
+        {
+          "name": "Umapei Construtora",
+          "tokens": 10441
         }
       ],
-      "total": 170268
+      "total": 369682
     }
   ],
   "prompts": [
+    {
+      "id": 336,
+      "empresa": "RODCON",
+      "pergunta": "considere do inicio da obra (dezembro de 2025) até final de dezembro de 2026",
+      "resposta": "Resumo da análise do fluxo de caixa da RL 120 entre dezembro de 2025 e dezembro de 2026, apenas pelo realizado e pelo previsto (pagamentos e recebimentos):\n\n- Saldo inicial: R$ 3.000,00\n- Créditos realizados: R$ 1.343.838,91\n- Débitos realizados: R$ 1.520.694,62\n- Saldo realizado em dezembro de 2026: R$ -176.855,71\n\nProjeção incluindo previstos:\n- A receber: R$ 363.161,96 (integralmente já em atraso)\n- A pagar: R$ 230.316,77 (grande parte já em atraso)\n- Saldo final previsto: R$ -41.010,52\n\nDiag",
+      "data": "17/12 15:30",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 334,
+      "empresa": "RODCON",
+      "pergunta": "esqueça o orçamento e o planejamento, olhe apenas para os números de fato executados (docmentos a receber e documentos a pagar) veja o gráfico de avanço e inversão de custos e me de o diagnóstivo de quanto temnpo leva para chegar em saldo 0",
+      "resposta": "Olhando apenas o realizado (documentos pagos e a receber):\n\n- A obra RL 120 iniciou dezembro de 2026 com saldo negativo de R$ 97.909,65 e realizou pagamentos que ampliaram o saldo negativo para R$ 173.855,71.\n- No mês, há previsão expressiva de recebimentos (R$ 363.161,96), contra R$ 194.579,42 previstos para pagar, o que pode quase zerar o déficit.\n- Se todo o valor previsto a receber entrar efetivamente (sem mais inadimplência) e todos os pagamentos seguirem o previsto, a obra ficaria com sald",
+      "data": "17/12 15:28",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 332,
+      "empresa": "RODCON",
+      "pergunta": "faça um diagnóstico de como está a obra da RL 120, sabendo que ela está negativa, e que o ritmo de faturamento e lucratividade vem aumentando, em quanto tempo, estimado, ela fica saldo 0?",
+      "resposta": "A obra RL 120 está em andamento e, pelos dados do sistema:\n\n- Seu custo realizado acumulado está em R$ 306.362,52 até dezembro de 2026, contra um custo orçado de R$ 7.905.218,31.\n- O valor financeiro realizado (R$ 983.236,92) supera bastante o planejado para o período (R$ 113.063,95), mas existe um erro nos lançamentos de avanço físico (acumulado em 869,6%), que pode distorcer a análise de ritmo.\n- Há contas a pagar em aberto (R$ 15.710,31 hoje e R$ 68.405,98 neste mês), com R$ 42.400,26 em atra",
+      "data": "17/12 15:25",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 330,
+      "empresa": "Umapei Construtora",
+      "pergunta": "me diga exemplos de aplicações que voce pode fazzer",
+      "resposta": "Sou o Primo IA, assistente do Obra Prima, e ajudo especificamente com sua empresa dentro da plataforma. Posso, por exemplo:\n\n- Consultar o andamento físico e financeiro das obras.\n- Gerar relatórios de custo, financeiro, medição ou gerais de uma obra.\n- Buscar informações sobre contas a pagar e receber, fluxo de caixa e saldo bancário.\n- Exibir histórico de compras, cotações e ordens de compra de uma obra.\n- Mostrar quem está alocado em cada obra e o custo da folha de mão de obra.\n- Consultar es",
+      "data": "17/12 14:35",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 328,
+      "empresa": "Umapei Construtora",
+      "pergunta": "o que voce é capaz de fazer",
+      "resposta": "Sou o Primo IA, o assistente do Obra Prima. Ajudo você com consultas e orientações sobre os módulos do sistema: obras, orçamento, financeiro, compras, diário de obra (RDO), estoque, mão de obra, apropriação, aprovações, galeria de arquivos, DRE, relatórios de obra e dúvidas sobre o uso da plataforma.\n\nEm que posso ajudar?",
+      "data": "17/12 14:35",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 326,
+      "empresa": "W&W Engenharia",
+      "pergunta": "quero só do cnpj 59464846000125",
+      "resposta": "Segue o panorama financeiro de todas as obras da W&W Engenharia (CNPJ 59.464.846/0001-25) em dezembro/2026:\n\n- Contas a pagar: R$ 75.860,52 em atraso (21 parcelas) e R$ 35.844,15 a vencer (57 parcelas); total em aberto: R$ 111.704,67.\n- Parcelas em atraso se concentram nas obras USINA LUCINARIA (R$ 59.842,07) e USINA FERNANDO MONTEIRO (R$ 6.910,97); CASA MAYARA concentra a vencer (R$ 30.681,23).\n- Fluxo de caixa em dezembro: créditos realizados R$ 28.715,18, débitos R$ 28.840,40, saldo do mês ne",
+      "data": "17/12 14:16",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 324,
+      "empresa": "W&W Engenharia",
+      "pergunta": "consegue fazer uma analise em todo os lançamento das obra da empresa w&W engenharia",
+      "resposta": "Aqui está o panorama financeiro das obras da empresa W&W Engenharia em dezembro/2026:\n\n- **Fluxo de caixa:** saldo inicial negativo em R$ 430.174,99; previsão de fechar o mês com saldo ainda mais negativo.\n- **Lançamentos realizados:** créditos e débitos quase iguais, saldo parcial segue negativo.\n- **Previsto para vencer:** os valores a receber não cobrem os valores a pagar; saldo previsto negativo.\n- **Em atraso:** há R$ 75.860,52 em contas a pagar atrasadas (21 parcelas), principalmente nas o",
+      "data": "17/12 14:14",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 322,
+      "empresa": "W&W Engenharia",
+      "pergunta": "queria melhoria do financeiro",
+      "resposta": "Aqui estão algumas formas de melhorar sua gestão financeira no Obra Prima:\n\n1. Padronize regras do módulo financeiro — ajuste padrões de lançamento, condição de pagamento e conta gerencial nas Configurações. Veja como: https://ajuda.obraprima.eng.br/financeiro/definir-as-regras-padrao-do-financeiro/\n\n2. Organize o plano de contas gerenciais — configure, edite ou crie categorias para facilitar a análise dos custos e receitas. Veja como: https://ajuda.obraprima.eng.br/configuracoes/financeiro-conf",
+      "data": "17/12 14:13",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 320,
+      "empresa": "W&W Engenharia",
+      "pergunta": "como posso melhor meu uso aqui no obra prima para ter uma gestão mais clara do meu negocio",
+      "resposta": "Veja duas formas de aprimorar sua gestão no Obra Prima:\n\n1. Use o módulo de Gestão de Tarefas para organizar e acompanhar atividades da equipe. Ele permite visualizar o andamento em colunas (como “A Fazer”, “Em Andamento” e “Concluído”), definir prioridades, associar tarefas a obras, identificar gargalos e melhorar a comunicação. Para detalhes: https://ajuda.obraprima.eng.br/gestao-de-tarefas/conhecer-o-modulo-de-gestao-de-tarefas/\n\n2. Utilize o módulo de Mão de Obra para registrar e monitorar a",
+      "data": "17/12 14:12",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 318,
+      "empresa": "RODCON",
+      "pergunta": "a dúvida, é permitido gerar mais de um documento financeiro por ordem de compra? pois ao reprovar o documento financeiro o mesmo será bloqueado, e terá o motivo da reprovação, sendo necessário gerar um novo documento financeiro da ordem de compra",
+      "resposta": "Sim, é **permitido gerar mais de um documento financeiro para a mesma ordem de compra** no Obra Prima.\n\nQuando você reprova um documento a pagar (DAP) vinculado a uma OC, esse documento fica bloqueado para pagamento, mas a ordem de compra **permanece apta** e você pode gerar um novo documento financeiro para liquidar esse compromisso. O sistema registra o histórico dos documentos gerados e reprovados para aquela OC, incluindo os motivos.\n\nEsse processo é comum nos casos de ajustes, divergências,",
+      "data": "17/12 11:11",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 316,
+      "empresa": "RODCON",
+      "pergunta": "e como eu faço para gerar um novo documento financeiro para pagar a ordem de compra em questão?",
+      "resposta": "Para gerar um novo documento financeiro para pagar uma ordem de compra:\n\n1. Acesse o módulo Compras.\n2. Clique em Ordens de Compra.\n3. Use os filtros de pesquisa para localizar a OC desejada e clique em Pesquisar.\n4. Marque a caixa da ordem de compra na lista.\n5. Clique em Gerar lançamento unificado no menu inferior.\n6. Preencha os dados obrigatórios do documento: tipo, datas, condição de pagamento, conta gerencial.\n7. Confira e ajuste (se quiser lançamento parcial) as quantidades dos itens. Cli",
+      "data": "17/12 11:09",
+      "atendido": true,
+      "sugestao": null
+    },
     {
       "id": 314,
       "empresa": "RODCON",
@@ -679,166 +798,52 @@
       "data": "10/12 17:13",
       "atendido": false,
       "sugestao": "Aprimorar a resposta para incluir dados diretos, sem reformulação necessária pelo usuário"
-    },
-    {
-      "id": 166,
-      "empresa": "Parque Engenharia",
-      "pergunta": "gostaria de saber o banco e a data prevista para o recebimento",
-      "resposta": "A última receita prevista a receber da empresa Parque Engenharia é de R$ 0,02, já está em atraso e está vinculada ao setor \"Administrativo\". No momento, não há receitas previstas a vencer.\n\nO sistema não mostra direto o banco nem a data prevista dessas receitas sem entrar no detalhe das parcelas. Se quiser, posso listar todas as receitas em atraso da empresa, mostrando a data prevista e, quando disponível, o banco relacionado a cada uma. Deseja ver essa lista?",
-      "data": "10/12 15:37",
-      "atendido": false,
-      "sugestao": "Ampliar a integração para que o assistente acesse: gostaria de saber o banco e a data prevista para o recebimento"
-    },
-    {
-      "id": 164,
-      "empresa": "Parque Engenharia",
-      "pergunta": "qual a ultima receita da empresa Parque Engenharia?",
-      "resposta": "A última receita da empresa Parque Engenharia foi de R$ 184.623,73 em créditos entre 01/12/2026 e hoje.\n\nSe deseja saber de onde vieram esses valores ou ver o extrato detalhado de algum banco, posso trazer! Quer detalhar algum ponto?",
-      "data": "10/12 15:36",
-      "atendido": true,
-      "sugestao": null
-    },
-    {
-      "id": 162,
-      "empresa": "Parque Engenharia",
-      "pergunta": "como esta o resultado da obra ABAEA?",
-      "resposta": "A obra ABAEA apresenta o seguinte resultado financeiro acumulado:\n\n- Receita realizada: R$ 1.672.239,93\n- Despesa realizada: R$ 449.896,37\n- Resultado realizado (lucro): R$ 1.222.343,56\n- Margem: 73,1%\n- Resultado previsto: R$ 777.506,12\n\nA obra está dando lucro, com um excelente resultado realizado até o momento.\n\nSe quiser o fluxo de caixa detalhado mês a mês, posso trazer. Deseja consultar?",
-      "data": "10/12 15:33",
-      "atendido": true,
-      "sugestao": null
-    },
-    {
-      "id": 160,
-      "empresa": "Silveira Construções",
-      "pergunta": "Custos administrativos da empresa silveira Construcoes",
-      "resposta": "Os custos administrativos são apurados no Obra Prima por cada obra individualmente, não pelo total da empresa. \n\nSe quiser, posso detalhar os custos apropriados (incluindo os administrativos) de alguma obra específica da Silveira Construções. Por favor, informe o nome da obra que deseja consultar!",
-      "data": "10/12 14:12",
-      "atendido": true,
-      "sugestao": null
-    },
-    {
-      "id": 158,
-      "empresa": "Silveira Construções",
-      "pergunta": "Me dá o total de gastos administrativos pagos entre 01/11/2026 a 30/11/2026",
-      "resposta": "No período de 01/11/2026 a 30/11/2026, não houve nenhum valor pago registrado na conta Gastos Administrativos.\n\nSe quiser detalhar por outra conta, consultar outro período ou buscar o valor previsto, posso verificar. Deseja consultar outro dado?",
-      "data": "10/12 14:11",
-      "atendido": true,
-      "sugestao": null
-    },
-    {
-      "id": 156,
-      "empresa": "Silveira Construções",
-      "pergunta": "Quero que você me envie o relatório de espelho de faturamento mensal referente a novembro de 2026 da Casa Prima 2026",
-      "resposta": "O relatório de espelho de faturamento mensal não está disponível no Primo IA. No momento, os tipos de relatório que posso gerar para a obra CASA PRIMA 2026 são: medição (avanço físico), financeiro (contas a pagar/receber), custo (previsto x realizado) e geral (todos os anteriores juntos).\n\nPor favor, me informe qual desses tipos você deseja para novembro de 2026.",
-      "data": "10/12 12:00",
-      "atendido": false,
-      "sugestao": "Adicionar relatório de espelho de faturamento mensal ao Primo IA"
-    },
-    {
-      "id": 154,
-      "empresa": "Silveira Construções",
-      "pergunta": "Veja se existe da obra casa Aya",
-      "resposta": "Na obra OBRA CASA AYA, existem as seguintes ordens de compra em aberto hoje:\n\n1. OC 004477 — C. DA SILVA NERES COMERCIO DE MATERIAIS PARA CONSTRUÇÃO LTDA\n   - Situação: Gerada\n   - Valor: R$ 2.650,00\n\n2. OC 004476 — L F CARVALHO DE OLIVEIRA\n   - Situação: Gerada\n   - Valor: R$ 572,00\n\nEssas ordens ainda estão apenas \"Geradas\" (em aberto).\n\nDeseja o detalhamento de alguma dessas OCs ou consultar ordens já recebidas?",
-      "data": "10/12 11:59",
-      "atendido": true,
-      "sugestao": null
-    },
-    {
-      "id": 152,
-      "empresa": "Silveira Construções",
-      "pergunta": "De todas as obras. Quero uma busca geral",
-      "resposta": "No momento, não é possível listar ordens de compra em aberto de todas as obras ao mesmo tempo — só dá para consultar as ordens de uma obra por vez.\n\nSe quiser, posso trazer as ordens de compra em aberto de uma obra específica. Qual obra deseja consultar?",
-      "data": "10/12 11:59",
-      "atendido": false,
-      "sugestao": "Adicionar suporte a consultas consolidadas multi-obra para visão gerencial completa"
-    },
-    {
-      "id": 150,
-      "empresa": "Silveira Construções",
-      "pergunta": "Veja para mim se existe alguma ordem de compra em aberta na data de hoje",
-      "resposta": "Não há ordens de compra em aberto hoje para a obra OBRA COMERCIAL WR. Todas as ordens de compra estão com a situação \"Recebida\", ou seja, totalmente recebidas.\n\nSe quiser consultar ordens em outra situação ou de datas anteriores, posso buscar para você. Deseja ver o histórico completo das OCs dessa obra?",
-      "data": "10/12 11:58",
-      "atendido": true,
-      "sugestao": null
-    },
-    {
-      "id": 148,
-      "empresa": "Silveira Construções",
-      "pergunta": "Está dentro da fase Loja",
-      "resposta": "O detalhamento dos itens e composições dentro da fase \"Loja\" da obra OBRA COMERCIAL WR, inclusive o valor exato destinado à administração local de obra, não é fornecido por nenhuma ferramenta do Primo IA neste momento. Só tenho acesso ao valor global da fase, que é de R$ 507.661,24.\n\nPara saber o custo de administração local exatamente, é preciso consultar o sistema de orçamento ou a planilha detalhada da obra.\n\nSe quiser, posso trazer a curva ABC dos insumos para ajudar na identificação dos cus",
-      "data": "10/12 11:57",
-      "atendido": false,
-      "sugestao": "Expor dados mais granulares: composições e itens detalhados por fase de orçamento"
-    },
-    {
-      "id": 146,
-      "empresa": "Silveira Construções",
-      "pergunta": "Obra WR",
-      "resposta": "No orçamento analítico da obra OBRA COMERCIAL WR, não há uma fase cadastrada com o nome \"Taxa de administração local de obra\". As fases orçadas são:\n\n- Serviços Preliminares: R$ 11.516,67\n- Muro de Arrimo e Muro de Divisa: R$ 65.117,21\n- Loja: R$ 507.661,24\n\nSe a taxa de administração local de obra estiver dentro de alguma composição dessas fases, é preciso ver o detalhamento dos itens.\n\nPosso trazer a Curva ABC dos insumos da obra ou orientar como encontrar esse valor detalhado nas composições.",
-      "data": "10/12 11:57",
-      "atendido": false,
-      "sugestao": "Expor dados mais granulares: composições e itens detalhados por fase de orçamento"
-    },
-    {
-      "id": 144,
-      "empresa": "Silveira Construções",
-      "pergunta": "Primo veja qual o custo total considerado no orçamento analicito da Welica Rocha, referente a taxa de administração local de obra.",
-      "resposta": "Não encontrei nenhuma obra chamada \"Welica Rocha\" cadastrada entre as suas obras. Por favor, confira se o nome está correto ou envie parte do nome como aparece no sistema para que eu possa localizar a obra certa e trazer o custo referente à taxa de administração local de obra no orçamento analítico.",
-      "data": "10/12 11:57",
-      "atendido": true,
-      "sugestao": null
-    },
-    {
-      "id": 142,
-      "empresa": "Silveira Construções",
-      "pergunta": "Fala primo. Joia?",
-      "resposta": "Oi! Eu sou o Primo IA, assistente do Obra Prima, pronto para ajudar com suas dúvidas sobre obras, orçamento, financeiro, compras, RDO, estoque, mão de obra, apropriação, aprovações, galeria, DRE, relatórios e mais.\n\nEm que posso ajudar hoje?",
-      "data": "10/12 11:55",
-      "atendido": true,
-      "sugestao": null
     }
   ],
   "promptStats": {
-    "total": 64,
-    "atendidos": 48,
-    "limitacoes": 16
+    "total": 62,
+    "atendidos": 51,
+    "limitacoes": 11
   },
-  "newCompanies": [],
+  "newCompanies": [
+    "W&W Engenharia",
+    "Umapei Construtora"
+  ],
   "insights": [
     {
-      "titulo": "Consultas consolidadas multi-obra",
-      "descricao": "Usuários precisam de visão geral de compras, cotações e pedidos de todas as obras ao mesmo tempo, sem navegar obra por obra.",
-      "impacto": "alto",
-      "frequencia": 4,
-      "prioridade": 90
-    },
-    {
       "titulo": "Lançamentos e leitura de documentos externos",
-      "descricao": "Usuários esperam que o assistente execute lançamentos, leia PDFs/prints enviados e crie registros diretamente no sistema.",
+      "descricao": "Usuários esperam que o assistente execute lançamentos, processe PDFs/prints enviados e crie registros no sistema sem precisar sair do chat.",
       "impacto": "alto",
       "frequencia": 3,
-      "prioridade": 83
+      "prioridade": 85
     },
     {
       "titulo": "Módulo de ferramentas e equipamentos locados",
-      "descricao": "Falta acesso a dados de ferramentas, escoras e equipamentos por obra com datas de início e fim, forçando controle manual.",
+      "descricao": "Falta acesso a dashboards de ferramentas, escoras e equipamentos elétricos locados por obra, com datas de início e fim e histórico de custos.",
       "impacto": "alto",
       "frequencia": 3,
-      "prioridade": 76
-    },
-    {
-      "titulo": "Dados granulares de orçamento e financeiro",
-      "descricao": "O assistente expõe apenas totais por fase; composições, itens detalhados, banco e data prevista de recebimento não são acessíveis.",
-      "impacto": "médio",
-      "frequencia": 5,
-      "prioridade": 71
+      "prioridade": 78
     },
     {
       "titulo": "Relatório consolidado de apropriações por funcionário",
-      "descricao": "Não há relatório unificado de horas e apropriações por funcionário em todas as obras; o sistema limita a consulta a uma obra por vez.",
+      "descricao": "Não há relatório unificado de horas e apropriações por funcionário em todas as obras do ano; o sistema limita a consulta a uma obra por vez.",
       "impacto": "médio",
       "frequencia": 2,
-      "prioridade": 58
+      "prioridade": 62
+    },
+    {
+      "titulo": "Quantitativos granulares de insumos por obra",
+      "descricao": "O assistente não expõe quantidades orçadas ou consumidas de insumos (metros de tubo, volumes) em obras inativas ou finalizadas.",
+      "impacto": "médio",
+      "frequencia": 2,
+      "prioridade": 55
+    },
+    {
+      "titulo": "Documentação técnica ausente na base de conhecimento",
+      "descricao": "Funcionalidades de cronograma (dependências com lag de dias) e configurações avançadas não estão documentadas na central de ajuda integrada.",
+      "impacto": "baixo",
+      "frequencia": 1,
+      "prioridade": 32
     }
   ]
 }
