@@ -240,18 +240,63 @@ function DayBreakdown() {
 }
 
 // ── Prompts Section ──────────────────────────────────────────────
+function highlight(text, term) {
+  if (!term) return text
+  const idx = text.toLowerCase().indexOf(term.toLowerCase())
+  if (idx === -1) return text
+  return (
+    <>
+      {text.slice(0, idx)}
+      <mark className="search-highlight">{text.slice(idx, idx + term.length)}</mark>
+      {text.slice(idx + term.length)}
+    </>
+  )
+}
+
 function PromptsSection() {
   const [filter, setFilter] = useState('todos')
+  const [search, setSearch] = useState('')
+  const [dateFilter, setDateFilter] = useState('todas')
+  const [companyFilter, setCompanyFilter] = useState('todas')
   const { prompts, promptStats } = dump
 
-  const filtered = filter === 'atendidos'
-    ? prompts.filter(p => p.atendido)
-    : filter === 'limitacoes'
-    ? prompts.filter(p => !p.atendido)
-    : prompts
+  const uniqueDates = [...new Set(prompts.map(p => p.data.slice(0, 5)))].sort((a, b) => {
+    const [da, ma] = a.split('/').map(Number)
+    const [db, mb] = b.split('/').map(Number)
+    return mb !== ma ? mb - ma : db - da
+  })
+  const uniqueCompanies = [...new Set(prompts.map(p => p.empresa))].sort()
+
+  const q = search.trim().toLowerCase()
+  const filtered = prompts
+    .filter(p => filter === 'todos' || (filter === 'atendidos' ? p.atendido : !p.atendido))
+    .filter(p => dateFilter === 'todas' || p.data.startsWith(dateFilter))
+    .filter(p => companyFilter === 'todas' || p.empresa === companyFilter)
+    .filter(p => !q || p.pergunta.toLowerCase().includes(q) || p.empresa.toLowerCase().includes(q) || p.resposta.toLowerCase().includes(q))
+
+  const hasFilters = filter !== 'todos' || dateFilter !== 'todas' || companyFilter !== 'todas' || search
+
+  function clearAll() {
+    setFilter('todos'); setSearch(''); setDateFilter('todas'); setCompanyFilter('todas')
+  }
 
   return (
     <div>
+      <div className="prompts-search-row">
+        <div className="search-wrap">
+          <span className="search-icon">⌕</span>
+          <input
+            className="search-input"
+            type="text"
+            placeholder="Buscar por empresa, pergunta ou resposta…"
+            value={search}
+            onChange={e => setSearch(e.target.value)}
+          />
+          {search && <button className="search-clear" onClick={() => setSearch('')}>×</button>}
+        </div>
+        <span className="last-update">Dump gerado em {genTime}</span>
+      </div>
+
       <div className="prompts-toolbar">
         <div className="prompts-filters">
           <button className={`filter-btn${filter === 'todos' ? ' active' : ''}`} onClick={() => setFilter('todos')}>
@@ -264,25 +309,46 @@ function PromptsSection() {
             ✗ Limitações <span className="filter-count">{promptStats.limitacoes}</span>
           </button>
         </div>
-        <span className="last-update">Dump gerado em {genTime}</span>
+        <div className="filter-selects">
+          <select className="filter-select" value={dateFilter} onChange={e => setDateFilter(e.target.value)}>
+            <option value="todas">Todas as datas</option>
+            {uniqueDates.map(d => <option key={d} value={d}>{d}</option>)}
+          </select>
+          <select className="filter-select" value={companyFilter} onChange={e => setCompanyFilter(e.target.value)}>
+            <option value="todas">Todas as empresas</option>
+            {uniqueCompanies.map(c => <option key={c} value={c}>{c}</option>)}
+          </select>
+          {hasFilters && <button className="clear-filters-btn" onClick={clearAll}>Limpar</button>}
+        </div>
+      </div>
+
+      <div className="filter-results-bar">
+        <span className="filter-results-count">
+          {filtered.length === prompts.length
+            ? `${prompts.length} prompts`
+            : `${filtered.length} de ${prompts.length} prompts`}
+        </span>
       </div>
 
       <div className="prompts-list">
+        {filtered.length === 0 && (
+          <div className="prompts-empty">Nenhum prompt encontrado para os filtros selecionados.</div>
+        )}
         {filtered.map(p => (
           <div key={p.id} className={`prompt-card${p.atendido ? '' : ' limitacao'}`}>
             <div className="prompt-card-header">
-              <span className="prompt-company">{p.empresa}</span>
+              <span className="prompt-company">{highlight(p.empresa, search)}</span>
               <span className={`prompt-status ${p.atendido ? 'atendido' : 'limitacao'}`}>
-                {p.atendido ? '✓ Atendido' : '✗ Limitação do sistema'}
+                {p.atendido ? '✓ Atendido' : '✗ Limitação'}
               </span>
               <span className="prompt-date">{p.data}</span>
             </div>
 
-            <div className="prompt-text">"{p.pergunta}"</div>
+            <div className="prompt-text">"{highlight(p.pergunta, search)}"</div>
 
             {p.resposta && (
               <div className="prompt-response">
-                {p.resposta.length > 180 ? p.resposta.substring(0, 180) + '…' : p.resposta}
+                {highlight(p.resposta.length > 220 ? p.resposta.slice(0, 220) + '…' : p.resposta, search)}
               </div>
             )}
 
