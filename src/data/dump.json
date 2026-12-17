@@ -802,5 +802,43 @@
     "total": 64,
     "atendidos": 48,
     "limitacoes": 16
-  }
+  },
+  "newCompanies": [],
+  "insights": [
+    {
+      "titulo": "Consultas consolidadas multi-obra",
+      "descricao": "Usuários precisam de visão geral de compras, cotações e pedidos de todas as obras ao mesmo tempo, sem navegar obra por obra.",
+      "impacto": "alto",
+      "frequencia": 4,
+      "prioridade": 90
+    },
+    {
+      "titulo": "Lançamentos e leitura de documentos externos",
+      "descricao": "Usuários esperam que o assistente execute lançamentos, leia PDFs/prints enviados e crie registros diretamente no sistema.",
+      "impacto": "alto",
+      "frequencia": 3,
+      "prioridade": 83
+    },
+    {
+      "titulo": "Módulo de ferramentas e equipamentos locados",
+      "descricao": "Falta acesso a dados de ferramentas, escoras e equipamentos por obra com datas de início e fim, forçando controle manual.",
+      "impacto": "alto",
+      "frequencia": 3,
+      "prioridade": 76
+    },
+    {
+      "titulo": "Dados granulares de orçamento e financeiro",
+      "descricao": "O assistente expõe apenas totais por fase; composições, itens detalhados, banco e data prevista de recebimento não são acessíveis.",
+      "impacto": "médio",
+      "frequencia": 5,
+      "prioridade": 71
+    },
+    {
+      "titulo": "Relatório consolidado de apropriações por funcionário",
+      "descricao": "Não há relatório unificado de horas e apropriações por funcionário em todas as obras; o sistema limita a consulta a uma obra por vez.",
+      "impacto": "médio",
+      "frequencia": 2,
+      "prioridade": 58
+    }
+  ]
 }
