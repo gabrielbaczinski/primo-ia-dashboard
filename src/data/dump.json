@@ -811,39 +811,39 @@
   ],
   "insights": [
     {
-      "titulo": "Lançamentos e leitura de documentos externos",
-      "descricao": "Usuários esperam que o assistente execute lançamentos, processe PDFs/prints enviados e crie registros no sistema sem precisar sair do chat.",
+      "titulo": "Acesso a dados de ferramentas e equipamentos",
+      "descricao": "O assistente não expõe registros de ferramentas, escoras e equipamentos locados por obra, impedindo análise de custo operacional via consulta.",
       "impacto": "alto",
       "frequencia": 3,
-      "prioridade": 85
+      "prioridade": 88
     },
     {
-      "titulo": "Módulo de ferramentas e equipamentos locados",
-      "descricao": "Falta acesso a dashboards de ferramentas, escoras e equipamentos elétricos locados por obra, com datas de início e fim e histórico de custos.",
+      "titulo": "Consultas consolidadas multi-obra",
+      "descricao": "O assistente consulta uma obra por vez; usuários precisam de visão consolidada de compras, OCs e cotações em aberto em todas as obras simultaneamente.",
       "impacto": "alto",
-      "frequencia": 3,
-      "prioridade": 78
+      "frequencia": 4,
+      "prioridade": 82
     },
     {
-      "titulo": "Relatório consolidado de apropriações por funcionário",
-      "descricao": "Não há relatório unificado de horas e apropriações por funcionário em todas as obras do ano; o sistema limita a consulta a uma obra por vez.",
+      "titulo": "Relatório de apropriações por funcionário",
+      "descricao": "Falta visão consolidada de horas e apropriações por funcionário em todas as obras do período; o sistema só expõe esse dado obra a obra.",
       "impacto": "médio",
       "frequencia": 2,
-      "prioridade": 62
+      "prioridade": 65
     },
     {
-      "titulo": "Quantitativos granulares de insumos por obra",
-      "descricao": "O assistente não expõe quantidades orçadas ou consumidas de insumos (metros de tubo, volumes) em obras inativas ou finalizadas.",
+      "titulo": "Dados granulares de composições e quantitativos",
+      "descricao": "O assistente expõe apenas totais por fase do orçamento; composições, itens detalhados e quantitativos de insumos por etapa não estão acessíveis para consulta.",
       "impacto": "médio",
       "frequencia": 2,
-      "prioridade": 55
+      "prioridade": 58
     },
     {
-      "titulo": "Documentação técnica ausente na base de conhecimento",
-      "descricao": "Funcionalidades de cronograma (dependências com lag de dias) e configurações avançadas não estão documentadas na central de ajuda integrada.",
+      "titulo": "Redirecionamento quando recusa solicitação",
+      "descricao": "Ao recusar pedidos fora do escopo de leitura, o assistente poderia sugerir ativamente o que é possível consultar dentro do mesmo contexto do usuário.",
       "impacto": "baixo",
-      "frequencia": 1,
-      "prioridade": 32
+      "frequencia": 3,
+      "prioridade": 40
     }
   ]
 }
