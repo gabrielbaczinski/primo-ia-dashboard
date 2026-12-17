@@ -2,7 +2,7 @@
 // Fetches all data from Metabase and writes src/data/dump.json
 // Run: node scripts/dump.js
 
-import { writeFileSync } from 'fs';
+import { writeFileSync, readFileSync, existsSync } from 'fs';
 import { join, dirname } from 'path';
 import { fileURLToPath } from 'url';
 const __dirname = dirname(fileURLToPath(import.meta.url));
@@ -241,6 +241,17 @@ async function fetchPrompts() {
 async function main() {
   console.log('🔄 Iniciando dump do Metabase...');
 
+  const outPath = join(__dirname, '..', 'src', 'data', 'dump.json');
+
+  // Lê dump anterior para detectar empresas novas
+  let previousCompanyNames = [];
+  if (existsSync(outPath)) {
+    try {
+      const prev = JSON.parse(readFileSync(outPath, 'utf-8'));
+      previousCompanyNames = (prev.companies || []).map(c => c.name);
+    } catch {}
+  }
+
   const [kpis, companies, dailyData, prompts] = await Promise.all([
     fetchKPIs(),
     fetchCompanies(),
@@ -250,6 +261,9 @@ async function main() {
 
   const atendidos = prompts.filter(p => p.atendido).length;
   const limitacoes = prompts.length - atendidos;
+  const newCompanies = companies
+    .filter(c => !previousCompanyNames.includes(c.name))
+    .map(c => c.name);
 
   const dump = {
     generatedAt: new Date().toISOString(),
@@ -261,14 +275,15 @@ async function main() {
     dailyData,
     prompts,
     promptStats: { total: prompts.length, atendidos, limitacoes },
+    newCompanies,
   };
 
-  const outPath = join(__dirname, '..', 'src', 'data', 'dump.json');
   writeFileSync(outPath, JSON.stringify(dump, null, 2), 'utf-8');
 
   console.log(`✅ dump.json gerado em ${outPath}`);
   console.log(`   ${companies.length} empresas · ${dailyData.length} dias · ${prompts.length} prompts (${atendidos} atendidos, ${limitacoes} limitações)`);
   console.log(`   Total tokens: ${fmt(kpis.totalTokens)}`);
+  if (newCompanies.length > 0) console.log(`   🆕 Novas empresas: ${newCompanies.join(', ')}`);
 }
 
 main().catch(err => { console.error('❌', err.message); process.exit(1); });
