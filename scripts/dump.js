@@ -237,18 +237,77 @@ async function fetchPrompts() {
   });
 }
 
+// ── AI Insights ──────────────────────────────────────────────────
+async function fetchInsights(limitacaoPrompts, previousInsights = []) {
+  const CLAUDE_KEY = process.env.ANTHROPIC_API_KEY;
+  if (!CLAUDE_KEY) {
+    console.log('  → ANTHROPIC_API_KEY não definida — mantendo insights anteriores.');
+    return previousInsights;
+  }
+
+  console.log(`  → Analisando ${limitacaoPrompts.length} limitações com Claude...`);
+
+  const cases = limitacaoPrompts.slice(0, 60).map((p, i) =>
+    `[${i + 1}] ${p.empresa}: "${p.pergunta.slice(0, 150)}"`
+  ).join('\n');
+
+  try {
+    const res = await fetch('https://api.anthropic.com/v1/messages', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'x-api-key': CLAUDE_KEY,
+        'anthropic-version': '2023-06-01',
+      },
+      body: JSON.stringify({
+        model: 'claude-haiku-4-5-20251001',
+        max_tokens: 1024,
+        messages: [{
+          role: 'user',
+          content: `Você é um analista de produto da Obra Prima. Analise esses casos onde o Primo IA (assistente de gestão de obras da construção civil) não atendeu completamente ao usuário.
+
+Identifique os 5 principais padrões de limitação, agrupando por tema funcional. Para cada padrão:
+- titulo: nome curto e direto (máx 55 chars)
+- descricao: o que o usuário quer que o sistema ainda não faz (máx 130 chars)
+- impacto: "alto" (bloqueia o trabalho), "médio" (gera retrabalho) ou "baixo" (melhoria menor)
+- frequencia: quantos dos casos abaixo se encaixam nesse padrão (número inteiro)
+- prioridade: score 1-100, priorizando frequência × impacto (100 = máxima prioridade)
+
+Retorne APENAS o JSON válido, sem texto adicional:
+[{"titulo":"...","descricao":"...","impacto":"alto","frequencia":5,"prioridade":85}]
+
+Casos de limitação analisados (${limitacaoPrompts.length} no total):
+${cases}`,
+        }],
+      }),
+    });
+
+    const data = await res.json();
+    const text = data.content?.[0]?.text || '';
+    const match = text.match(/\[[\s\S]*\]/);
+    if (!match) throw new Error('JSON não encontrado na resposta');
+    const insights = JSON.parse(match[0]);
+    console.log(`   ✓ ${insights.length} insights gerados`);
+    return insights;
+  } catch (err) {
+    console.warn(`  ⚠ Insights falhou: ${err.message} — mantendo anteriores`);
+    return previousInsights;
+  }
+}
+
 // ── Main ─────────────────────────────────────────────────────────
 async function main() {
   console.log('🔄 Iniciando dump do Metabase...');
 
   const outPath = join(__dirname, '..', 'src', 'data', 'dump.json');
 
-  // Lê dump anterior para detectar empresas novas
   let previousCompanyNames = [];
+  let previousInsights = [];
   if (existsSync(outPath)) {
     try {
       const prev = JSON.parse(readFileSync(outPath, 'utf-8'));
       previousCompanyNames = (prev.companies || []).map(c => c.name);
+      previousInsights = prev.insights || [];
     } catch {}
   }
 
@@ -265,6 +324,9 @@ async function main() {
     .filter(c => !previousCompanyNames.includes(c.name))
     .map(c => c.name);
 
+  const limitacaoPrompts = prompts.filter(p => !p.atendido);
+  const insights = await fetchInsights(limitacaoPrompts, previousInsights);
+
   const dump = {
     generatedAt: new Date().toISOString(),
     kpis: {
@@ -276,6 +338,7 @@ async function main() {
     prompts,
     promptStats: { total: prompts.length, atendidos, limitacoes },
     newCompanies,
+    insights,
   };
 
   writeFileSync(outPath, JSON.stringify(dump, null, 2), 'utf-8');

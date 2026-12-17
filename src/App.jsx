@@ -250,6 +250,34 @@ function highlight(text, term) {
   )
 }
 
+// ── Insights Section ─────────────────────────────────────────────
+function InsightsSection() {
+  const insights = dump.insights || []
+  if (insights.length === 0) return (
+    <div className="insights-empty">Nenhum insight gerado ainda. O cron irá analisar as limitações na próxima execução.</div>
+  )
+  const sorted = [...insights].sort((a, b) => b.prioridade - a.prioridade)
+  return (
+    <div className="insights-list">
+      {sorted.map((ins, i) => (
+        <div className="insight-item" key={i}>
+          <div className="insight-header">
+            <div className="insight-rank">#{i + 1}</div>
+            <div className="insight-title">{ins.titulo}</div>
+            <span className={`insight-badge ${ins.impacto}`}>{ins.impacto}</span>
+            <span className="insight-freq">{ins.frequencia} caso{ins.frequencia !== 1 ? 's' : ''}</span>
+          </div>
+          <div className="insight-desc">{ins.descricao}</div>
+          <div className="insight-bar-wrap">
+            <div className="insight-bar" style={{ width: `${ins.prioridade}%` }} />
+            <span className="insight-score">prioridade {ins.prioridade}/100</span>
+          </div>
+        </div>
+      ))}
+    </div>
+  )
+}
+
 // ── Prompts Section ──────────────────────────────────────────────
 function PromptsSection() {
   const [filter, setFilter] = useState('todos')
@@ -264,10 +292,16 @@ function PromptsSection() {
     return mb !== ma ? mb - ma : db - da
   })
   const uniqueCompanies = [...new Set(prompts.map(p => p.empresa))].sort()
+  const sugestoesCount = prompts.filter(p => p.sugestao).length
 
   const q = search.trim().toLowerCase()
   const filtered = prompts
-    .filter(p => filter === 'todos' || (filter === 'atendidos' ? p.atendido : !p.atendido))
+    .filter(p => {
+      if (filter === 'atendidos') return p.atendido
+      if (filter === 'limitacoes') return !p.atendido
+      if (filter === 'sugestoes') return !!p.sugestao
+      return true
+    })
     .filter(p => dateFilter === 'todas' || p.data.startsWith(dateFilter))
     .filter(p => companyFilter === 'todas' || p.empresa === companyFilter)
     .filter(p => !q || p.pergunta.toLowerCase().includes(q) || p.empresa.toLowerCase().includes(q) || p.resposta.toLowerCase().includes(q))
@@ -305,6 +339,9 @@ function PromptsSection() {
           </button>
           <button className={`filter-btn danger${filter === 'limitacoes' ? ' active' : ''}`} onClick={() => setFilter('limitacoes')}>
             ✗ Limitações <span className="filter-count">{promptStats.limitacoes}</span>
+          </button>
+          <button className={`filter-btn warning${filter === 'sugestoes' ? ' active' : ''}`} onClick={() => setFilter('sugestoes')}>
+            ✦ Sugestões <span className="filter-count">{sugestoesCount}</span>
           </button>
         </div>
         <div className="filter-selects">
@@ -393,6 +430,11 @@ export default function App() {
       <div className="section">
         <div className="section-title">Uso por Dia — Detalhamento</div>
         <DayBreakdown />
+      </div>
+
+      <div className="section">
+        <div className="section-title">Insights de Melhoria — gerado por IA</div>
+        <InsightsSection />
       </div>
 
       <div className="section">
