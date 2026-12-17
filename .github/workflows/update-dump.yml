@@ -25,8 +25,8 @@ jobs:
 
       - name: Commit e push (se houve mudança)
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git config user.name "gabrielbaczinsk"
+          git config user.email "gabriel.santana@01tec.com.br"
           git add src/data/dump.json
           if git diff --staged --quiet; then
             echo "Sem mudanças no dump, nada a commitar."
