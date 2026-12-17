@@ -1,103 +1,103 @@
 {
-  "generatedAt": "2026-12-17T13:39:00.199Z",
+  "generatedAt": "2026-12-17T14:08:59.448Z",
   "kpis": {
-    "totalTokens": 1073265,
+    "totalTokens": 1121031,
     "companies": 18,
     "daysWithUsage": 4,
     "primeiroDia": "2026-12-10T00:00:00-03:00",
     "ultimoDia": "2026-12-17T00:00:00-03:00",
-    "fullResponseRate": 74
+    "fullResponseRate": 75
   },
   "companies": [
     {
       "name": "Grupo PGO",
       "rawName": "Grupo PGO - Propósito Gestão de Obras",
       "tokens": 244855,
-      "pct": "22.8"
+      "pct": "21.8"
     },
     {
       "name": "Silveira Construções",
       "rawName": "SILVEIRA CONSTRUÇÕES E EMPREENDIMENTOS LTDA",
       "tokens": 172768,
-      "pct": "16.1"
+      "pct": "15.4"
+    },
+    {
+      "name": "RODCON",
+      "rawName": "RODCON SERVICOS UNIPESSOAL LTDA",
+      "tokens": 109844,
+      "pct": "9.8"
     },
     {
       "name": "CE Nossa Engenharia",
       "rawName": "CE - NOSSA ENGENHARIA E SERVICOS LTDA",
       "tokens": 109582,
-      "pct": "10.2"
+      "pct": "9.8"
     },
     {
       "name": "Monte Engenharia",
       "rawName": "Monte Engenharia Ltda",
       "tokens": 102348,
-      "pct": "9.5"
-    },
-    {
-      "name": "RODCON",
-      "rawName": "RODCON SERVICOS UNIPESSOAL LTDA",
-      "tokens": 62078,
-      "pct": "5.8"
+      "pct": "9.1"
     },
     {
       "name": "Parque Engenharia",
       "rawName": "PARQUE ENGENHARIA E CONSTRUCAO LTDA",
       "tokens": 55736,
-      "pct": "5.2"
+      "pct": "5.0"
     },
     {
       "name": "Prista Construtora",
       "rawName": "Prista Construtora Ltda",
       "tokens": 53603,
-      "pct": "5.0"
+      "pct": "4.8"
     },
     {
       "name": "TEZA Engenharia",
       "rawName": "TEZA ENGENHARIA E CONSTRUÇÕES LTDA",
       "tokens": 53483,
-      "pct": "5.0"
+      "pct": "4.8"
     },
     {
       "name": "GIGLIO Engenharia",
       "rawName": "GIGLIO ENGENHARIA LTDA",
       "tokens": 47595,
-      "pct": "4.4"
+      "pct": "4.2"
     },
     {
       "name": "LARS Locações",
       "rawName": "LARS LOCACOES E ENGENHARIA LTDA",
       "tokens": 31939,
-      "pct": "3.0"
+      "pct": "2.8"
     },
     {
       "name": "Torrent Construções",
       "rawName": "TORRENT CONSTRUÇÕES LTDA",
       "tokens": 30123,
-      "pct": "2.8"
+      "pct": "2.7"
     },
     {
       "name": "Roxia Engenharia",
       "rawName": "Roxia Engenharia",
       "tokens": 21306,
-      "pct": "2.0"
+      "pct": "1.9"
     },
     {
       "name": "IL Azevedo Eng.",
       "rawName": "I L AZEVEDO ENGENHARIA - RIO GRANDE DO NORTE",
       "tokens": 21239,
-      "pct": "2.0"
+      "pct": "1.9"
     },
     {
       "name": "Soluções Engenharia",
       "rawName": "SOLUÇÕES ENG. E CONS. EM PROJ. E CONVÊNIOS LTDA",
       "tokens": 20738,
-      "pct": "1.9"
+      "pct": "1.8"
     },
     {
       "name": "Allianz Construção",
       "rawName": "Allianz Construção de Obras Ltda",
       "tokens": 16105,
-      "pct": "1.5"
+      "pct": "1.4"
     },
     {
       "name": "AC CON Construções",
@@ -109,13 +109,13 @@
       "name": "Delta T Manutenção",
       "rawName": "Delta T Manutencao Ltda",
       "tokens": 10446,
-      "pct": "1.0"
+      "pct": "0.9"
     },
     {
       "name": "Grupo GS",
       "rawName": "Grupo GS",
       "tokens": 5023,
-      "pct": "0.5"
+      "pct": "0.4"
     }
   ],
   "dailyData": [
@@ -202,7 +202,7 @@
       "companies": [
         {
           "name": "RODCON",
-          "tokens": 62078
+          "tokens": 109844
         },
         {
           "name": "Roxia Engenharia",
@@ -217,10 +217,55 @@
           "tokens": 18380
         }
       ],
-      "total": 122502
+      "total": 170268
     }
   ],
   "prompts": [
+    {
+      "id": 314,
+      "empresa": "RODCON",
+      "pergunta": "ou seja, se eu reprovar, eu bloqueio o pagamento do fornecedor, mesmo tendo sido fornecido o item, independente do motivo da reprovação?",
+      "resposta": "Isso mesmo: se você **reprovar** o documento a pagar, o pagamento ao fornecedor fica bloqueado, mesmo que os itens já tenham sido fornecidos. O documento reprovado não poderá ser pago ou liquidado pelo sistema, permanecendo registrado apenas para conferência e histórico.\n\nA reprovação impede o processo de pagamento financeiro ao fornecedor, independente do motivo, mas **não altera o status da ordem de compra** nem desfaz o registro do fornecimento. Se houver algum erro ou necessidade de ajuste, ",
+      "data": "17/12 11:08",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 312,
+      "empresa": "RODCON",
+      "pergunta": "ou seja, você quer dizer, que reprovar ou excluir um dap, terá a mesma funcionalidade?",
+      "resposta": "No Obra Prima, **reprovar** e **excluir** um documento a pagar (DAP) não têm a mesma funcionalidade:\n\n- **Reprovar:**  \n    - O documento a pagar permanece no sistema, fica bloqueado para qualquer nova ação (não pode ser editado, pago ou liquidado) e sai da lista de pendências.  \n    - Fica registrado no histórico, normalmente com a justificativa da reprovação.  \n    - O vínculo com a ordem de compra permanece para consulta/histórico.\n\n- **Excluir:**  \n    - Nem todo documento pode ser excluído;",
+      "data": "17/12 11:07",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 310,
+      "empresa": "RODCON",
+      "pergunta": "a ordem de compra aprovada, o documento financeiro gerado, pressupõe que já existe a obrigação de pagamento do fornecedor, e que os itens já foram fornecidos ou estão a ser fornecidos, se eu travar este documento financeiro, o que acontece com a ordem de compra? já que o fornecedor, teoricamente, nã",
+      "resposta": "Ótima dúvida! Aqui está o fluxo do Obra Prima:\n\n- **Ao aprovar uma ordem de compra:** normalmente, o sistema gera automaticamente o documento financeiro a pagar, relacionando-o àquela OC.  \n- **Se você trava/reprova/cancela o documento financeiro após ele ter sido gerado:**  \n    - O documento a pagar fica bloqueado para novos pagamentos e não aparece mais como pendência financeira.  \n    - **A ordem de compra (OC) continua válida** — ou seja, ela permanece com status aprovado/efetivado e não vo",
+      "data": "17/12 11:04",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 308,
+      "empresa": "RODCON",
+      "pergunta": "se existe aba de aprovação de documento, é porque há alguma ação após uma reprovação do mesmo, ele volta para edição? ou é cancelado?",
+      "resposta": "Quando você reprova um documento a pagar na aba de aprovação, ele não volta para edição e não é cancelado: após a reprovação (com justificativa obrigatória), o documento sai da lista de pendências e fica bloqueado para novas ações — não pode mais ser alterado.\n\nVeja o passo a passo detalhado sobre aprovação e reprovação neste artigo:  \nhttps://ajuda.obraprima.eng.br/configuracoes/aprovacoes-configuracoes/montar-o-fluxo-de-aprovacao-da-empresa/\n\nSe quiser, posso mostrar como consultar documentos ",
+      "data": "17/12 11:02",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 306,
+      "empresa": "RODCON",
+      "pergunta": "Quando um documento a pagar é reprovado, o que acontece com ele?",
+      "resposta": "A central de ajuda do Obra Prima não traz uma instrução específica sobre o que acontece quando um documento a pagar é \"reprovado\". O procedimento relacionado é o estorno: ao estornar um documento a pagar, cria-se um movimento financeiro de valor oposto e a parcela volta ao status \"Aberto\", ou seja, permanece como obrigação pendente. Não é possível excluir o documento após o estorno.\n\nVeja o passo a passo de estorno neste artigo:  \nhttps://ajuda.obraprima.eng.br/financeiro/documentos-a-pagar/faze",
+      "data": "17/12 11:01",
+      "atendido": true,
+      "sugestao": null
+    },
     {
       "id": 304,
       "empresa": "RODCON",
@@ -751,92 +796,11 @@
       "data": "10/12 11:55",
       "atendido": true,
       "sugestao": null
-    },
-    {
-      "id": 140,
-      "empresa": "Grupo PGO",
-      "pergunta": "Consegue me orientar como tirar o envio de emails pra notificação de compras? Chega pra todo mundo",
-      "resposta": "No Obra Prima, não há uma configuração central para desativar o envio de e-mails de notificação de compras para todos os usuários de uma só vez.\n\nCada usuário precisa ajustar sua própria preferência assim:\n1. Clique na flecha ao lado do seu nome.\n2. Selecione “Dados do usuário”.\n3. Na seção “Preferências”, desmarque “Receber e-mails com notificações do sistema”.\n4. Clique em “Salvar”.\n\nO passo a passo completo está aqui: https://ajuda.obraprima.eng.br/configuracoes/configuracoes-da-empresa/edita",
-      "data": "10/12 10:59",
-      "atendido": false,
-      "sugestao": "Adicionar configuração ao sistema: \"Consegue me orientar como tirar o envio de emails pra notifi\""
-    },
-    {
-      "id": 138,
-      "empresa": "Grupo PGO",
-      "pergunta": "por enquanto não",
-      "resposta": "Ok! Se precisar de mais detalhes sobre as contas do Administrativo, fluxo de caixa ou qualquer outro dado financeiro, é só pedir. Como posso ajudar agora?",
-      "data": "10/12 10:58",
-      "atendido": true,
-      "sugestao": null
-    },
-    {
-      "id": 136,
-      "empresa": "Grupo PGO",
-      "pergunta": "liste",
-      "resposta": "Segue a lista das contas a pagar em atraso (mais antigas) do centro de custo ou obra Administrativo:\n\n1. Daniele Amaro Galhardo — R$ 640,00 — venc. 20/08/2026 — 112 dias em atraso\n2. Tiago Melquisedeque — R$ 1.442,69 — venc. 05/10/2026 — 66 dias\n3. Ronaldo da Encarnação — R$ 1.442,69 — venc. 05/10/2026 — 66 dias\n4. Daniele Amaro Galhardo — R$ 1.442,69 — venc. 05/10/2026 — 66 dias\n5. Tiago Melquisedeque — R$ 1.442,69 — venc. 05/11/2026 — 35 dias\n6. Ronaldo da Encarnação — R$ 1.442,69 — venc. 05/1",
-      "data": "10/12 10:56",
-      "atendido": true,
-      "sugestao": null
-    },
-    {
-      "id": 134,
-      "empresa": "Grupo PGO",
-      "pergunta": "Contas a pagar do Centro de custo Administrativo, obra Administrativo",
-      "resposta": "No centro de custo ou obra \"Administrativo\", há as seguintes contas a pagar em aberto:\n\n- Em atraso: 15 parcelas, totalizando R$ 17.962,87\n- A vencer: 31 parcelas, totalizando R$ 35.323,49\n- Total em aberto: 46 parcelas, somando R$ 53.286,36\n\nA maioria das parcelas ainda está a vencer, mas há valores já vencidos.\n\nQuer ver os detalhes das 50 parcelas em atraso mais antigas do \"Administrativo\"?",
-      "data": "10/12 10:56",
-      "atendido": true,
-      "sugestao": null
-    },
-    {
-      "id": 132,
-      "empresa": "GIGLIO Engenharia",
-      "pergunta": "Olá primo, o que você pode fazer?",
-      "resposta": "Olá! Eu sou o Primo IA, o assistente do Obra Prima. Posso ajudar com informações e análises sobre obras, orçamento, financeiro, compras, diário de obra (RDO), estoque, mão de obra, apropriação, aprovações, galeria de arquivos, DRE, relatórios e dúvidas sobre como usar o sistema.\n\nEm que posso ajudar?",
-      "data": "10/12 10:52",
-      "atendido": true,
-      "sugestao": null
-    },
-    {
-      "id": 130,
-      "empresa": "Grupo PGO",
-      "pergunta": "o que temos em aberto pro Administrativo?",
-      "resposta": "No momento, não consigo detalhar todas as contas a pagar em aberto especificamente para o centro de custo \"Administrativo\" da obra 01. OB_GE_103 - VILLAGGIO_GV PARTICIPAÇÕES.\n\nO que posso trazer:\n- O total a pagar em aberto da obra (por situação: a vencer, em atraso, liquidado).\n- A lista de contas em atraso na obra (com fornecedor, documento, valor, vencimento e dias de atraso).\n- O resultado financeiro consolidado da obra.\n- O fluxo de caixa previsto e realizado.\n\nVocê prefere visualizar o tot",
-      "data": "10/12 10:43",
-      "atendido": true,
-      "sugestao": null
-    },
-    {
-      "id": 128,
-      "empresa": "Grupo PGO",
-      "pergunta": "Gere um pdf do contas a pagar em atraso",
-      "resposta": "O relatório financeiro da obra 01. OB_GE_103 - VILLAGGIO_GV PARTICIPAÇÕES foi gerado, trazendo:\n\n- Contas a pagar em atraso, detalhadas por fornecedor, número e descrição do documento, valor, vencimento e dias de atraso.\n- Gráficos e tabelas com todas as informações para análise.\n- Contas a receber da obra.\n\nPara exportar em PDF, utilize o botão de exportação disponível no próprio painel do relatório no chat.\n\nSe quiser filtrar as contas a pagar em atraso por fornecedor ou período, posso gerar u",
-      "data": "10/12 10:40",
-      "atendido": true,
-      "sugestao": null
-    },
-    {
-      "id": 126,
-      "empresa": "Grupo PGO",
-      "pergunta": "só em atraso",
-      "resposta": "Segue a lista das contas a pagar em atraso da obra 01. OB_GE_103 - VILLAGGIO_GV PARTICIPAÇÕES:\n\n1. PIATÃ BORRACHAS E FERRAMENTAS LTDA – Documento 209306, venc. 15/09/2026 (86 dias de atraso): R$ 186\n2. MARCOS ROBERTO DE MORAIS – Documento não informado, venc. 05/11/2026 (35 dias): R$ 100\n3. KIMETAIS – Documento 92997, venc. 07/11/2026 (33 dias): R$ 2.277,87\n4. COPICAL – Documento 788747, venc. 10/11/2026 (30 dias): R$ 518,69\n5. COPICAL – Documento 257234, venc. 10/11/2026 (30 dias): R$ 57,33\n6. ",
-      "data": "10/12 10:40",
-      "atendido": true,
-      "sugestao": null
-    },
-    {
-      "id": 124,
-      "empresa": "Grupo PGO",
-      "pergunta": "me de a lista dos documentos financeiros",
-      "resposta": "No momento, não é possível listar diretamente todos os documentos financeiros em aberto (contas a pagar) com número, fornecedor, valor, vencimento e descrição de uma vez só para a obra 01. OB_GE_103 - VILLAGGIO_GV PARTICIPAÇÕES.\n\nConsigo te mostrar:\n- A lista das contas a pagar em atraso (vencidas e ainda não pagas), com fornecedor, documento, vencimento e valor.\n- O resumo das contas a pagar (totais em atraso, a vencer e liquidado).\n\nQual dessas opções você deseja visualizar?",
-      "data": "10/12 10:39",
-      "atendido": false,
-      "sugestao": "Aprimorar a resposta para incluir dados diretos, sem reformulação necessária pelo usuário"
     }
   ],
   "promptStats": {
-    "total": 68,
-    "atendidos": 50,
-    "limitacoes": 18
+    "total": 64,
+    "atendidos": 48,
+    "limitacoes": 16
   }
 }
