@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import { kpis, dailyData, companies, responseData, fmt } from './data/data.js'
 import {
   BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip,
@@ -240,6 +240,110 @@ function CompanyTable() {
   )
 }
 
+// ── Prompts Section ──────────────────────────────────────────────
+function PromptsSection() {
+  const [data, setData] = useState(null)
+  const [loading, setLoading] = useState(true)
+  const [error, setError] = useState(null)
+  const [filter, setFilter] = useState('todos')
+  const [lastUpdate, setLastUpdate] = useState(null)
+
+  const fetchData = async () => {
+    setLoading(true)
+    setError(null)
+    try {
+      const res = await fetch('/api/prompts')
+      const json = await res.json()
+      if (json.error) throw new Error(json.error)
+      setData(json)
+      setLastUpdate(new Date())
+    } catch (e) {
+      setError('Erro ao carregar dados. Tente novamente.')
+    } finally {
+      setLoading(false)
+    }
+  }
+
+  useEffect(() => {
+    fetchData()
+    const interval = setInterval(fetchData, 15 * 60 * 1000)
+    return () => clearInterval(interval)
+  }, [])
+
+  if (loading) return (
+    <div className="card" style={{ padding: 32, textAlign: 'center', color: 'var(--text-muted)' }}>
+      Carregando prompts reais...
+    </div>
+  )
+  if (error) return (
+    <div className="card" style={{ padding: 24, color: 'var(--danger)' }}>{error}</div>
+  )
+  if (!data) return null
+
+  const filtered = filter === 'atendidos'
+    ? data.prompts.filter(p => p.atendido)
+    : filter === 'limitacoes'
+    ? data.prompts.filter(p => !p.atendido)
+    : data.prompts
+
+  return (
+    <div>
+      <div className="prompts-toolbar">
+        <div className="prompts-filters">
+          <button className={`filter-btn${filter === 'todos' ? ' active' : ''}`} onClick={() => setFilter('todos')}>
+            Todos <span className="filter-count">{data.stats.total}</span>
+          </button>
+          <button className={`filter-btn success${filter === 'atendidos' ? ' active' : ''}`} onClick={() => setFilter('atendidos')}>
+            ✓ Atendidos <span className="filter-count">{data.stats.atendidos}</span>
+          </button>
+          <button className={`filter-btn danger${filter === 'limitacoes' ? ' active' : ''}`} onClick={() => setFilter('limitacoes')}>
+            ✗ Limitações <span className="filter-count">{data.stats.limitacoes}</span>
+          </button>
+        </div>
+        <div className="prompts-meta">
+          {lastUpdate && (
+            <span className="last-update">
+              Atualizado {lastUpdate.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' })}
+              <span style={{ margin: '0 4px', color: 'var(--border-light)' }}>·</span>
+              auto-refresh 15 min
+            </span>
+          )}
+          <button className="refresh-btn" onClick={fetchData}>↻</button>
+        </div>
+      </div>
+
+      <div className="prompts-list">
+        {filtered.map(p => (
+          <div key={p.id} className={`prompt-card${p.atendido ? '' : ' limitacao'}`}>
+            <div className="prompt-card-header">
+              <span className="prompt-company">{p.empresa}</span>
+              <span className={`prompt-status ${p.atendido ? 'atendido' : 'limitacao'}`}>
+                {p.atendido ? '✓ Atendido' : '✗ Limitação do sistema'}
+              </span>
+              <span className="prompt-date">{p.data}</span>
+            </div>
+
+            <div className="prompt-text">"{p.pergunta}"</div>
+
+            {p.resposta && (
+              <div className="prompt-response">
+                {p.resposta.length > 180 ? p.resposta.substring(0, 180) + '…' : p.resposta}
+              </div>
+            )}
+
+            {!p.atendido && p.sugestao && (
+              <div className="prompt-sugestao">
+                <span className="sugestao-label">Sugestão de melhoria</span>
+                {p.sugestao}
+              </div>
+            )}
+          </div>
+        ))}
+      </div>
+    </div>
+  )
+}
+
 // ── App ──────────────────────────────────────────────────────────
 export default function App() {
   return (
@@ -276,6 +380,11 @@ export default function App() {
       <div className="section">
         <div className="section-title">Resumo por Empresa</div>
         <CompanyTable />
+      </div>
+
+      <div className="section">
+        <div className="section-title">Prompts Reais — Últimos 7 dias</div>
+        <PromptsSection />
       </div>
     </div>
   )
