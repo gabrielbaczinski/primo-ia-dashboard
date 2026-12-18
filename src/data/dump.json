@@ -1,103 +1,109 @@
 {
-  "generatedAt": "2026-12-18T11:34:27.649Z",
+  "generatedAt": "2026-12-18T15:13:23.725Z",
   "kpis": {
-    "totalTokens": 1320445,
-    "companies": 20,
-    "daysWithUsage": 4,
+    "totalTokens": 1380511,
+    "companies": 21,
+    "daysWithUsage": 5,
     "primeiroDia": "2026-12-10T00:00:00-03:00",
-    "ultimoDia": "2026-12-17T00:00:00-03:00",
-    "fullResponseRate": 85
+    "ultimoDia": "2026-12-18T00:00:00-03:00",
+    "fullResponseRate": 86
   },
   "companies": [
     {
       "name": "Grupo PGO",
       "rawName": "Grupo PGO - Propósito Gestão de Obras",
       "tokens": 244855,
-      "pct": "18.5"
+      "pct": "17.7"
     },
     {
       "name": "RODCON",
       "rawName": "RODCON SERVICOS UNIPESSOAL LTDA",
       "tokens": 206431,
-      "pct": "15.6"
+      "pct": "15.0"
     },
     {
       "name": "Silveira Construções",
       "rawName": "SILVEIRA CONSTRUÇÕES E EMPREENDIMENTOS LTDA",
       "tokens": 172768,
-      "pct": "13.1"
+      "pct": "12.5"
     },
     {
       "name": "CE Nossa Engenharia",
       "rawName": "CE - NOSSA ENGENHARIA E SERVICOS LTDA",
       "tokens": 109582,
-      "pct": "8.3"
+      "pct": "7.9"
     },
     {
       "name": "Monte Engenharia",
       "rawName": "Monte Engenharia Ltda",
       "tokens": 102348,
-      "pct": "7.8"
+      "pct": "7.4"
     },
     {
       "name": "W&W Engenharia",
       "rawName": "W&W Engenharia Ltda",
       "tokens": 92386,
-      "pct": "7.0"
+      "pct": "6.7"
+    },
+    {
+      "name": "VIGUINI ENGENHARIA",
+      "rawName": "VIGUINI ENGENHARIA LTDA",
+      "tokens": 60066,
+      "pct": "4.4"
     },
     {
       "name": "Parque Engenharia",
       "rawName": "PARQUE ENGENHARIA E CONSTRUCAO LTDA",
       "tokens": 55736,
-      "pct": "4.2"
+      "pct": "4.0"
     },
     {
       "name": "Prista Construtora",
       "rawName": "Prista Construtora Ltda",
       "tokens": 53603,
-      "pct": "4.1"
+      "pct": "3.9"
     },
     {
       "name": "TEZA Engenharia",
       "rawName": "TEZA ENGENHARIA E CONSTRUÇÕES LTDA",
       "tokens": 53483,
-      "pct": "4.1"
+      "pct": "3.9"
     },
     {
       "name": "GIGLIO Engenharia",
       "rawName": "GIGLIO ENGENHARIA LTDA",
       "tokens": 47595,
-      "pct": "3.6"
+      "pct": "3.4"
     },
     {
       "name": "LARS Locações",
       "rawName": "LARS LOCACOES E ENGENHARIA LTDA",
       "tokens": 31939,
-      "pct": "2.4"
+      "pct": "2.3"
     },
     {
       "name": "Torrent Construções",
       "rawName": "TORRENT CONSTRUÇÕES LTDA",
       "tokens": 30123,
-      "pct": "2.3"
+      "pct": "2.2"
     },
     {
       "name": "Roxia Engenharia",
       "rawName": "Roxia Engenharia",
       "tokens": 21306,
-      "pct": "1.6"
+      "pct": "1.5"
     },
     {
       "name": "IL Azevedo Eng.",
       "rawName": "I L AZEVEDO ENGENHARIA - RIO GRANDE DO NORTE",
       "tokens": 21239,
-      "pct": "1.6"
+      "pct": "1.5"
     },
     {
       "name": "Soluções Engenharia",
       "rawName": "SOLUÇÕES ENG. E CONS. EM PROJ. E CONVÊNIOS LTDA",
       "tokens": 20738,
-      "pct": "1.6"
+      "pct": "1.5"
     },
     {
       "name": "Allianz Construção",
@@ -109,7 +115,7 @@
       "name": "AC CON Construções",
       "rawName": "AC CON Construções Ltda",
       "tokens": 14298,
-      "pct": "1.1"
+      "pct": "1.0"
     },
     {
       "name": "Delta T Manutenção",
@@ -238,9 +244,55 @@
         }
       ],
       "total": 369682
+    },
+    {
+      "date": "2026-12-18",
+      "companies": [
+        {
+          "name": "VIGUINI ENGENHARIA",
+          "tokens": 60066
+        }
+      ],
+      "total": 60066
     }
   ],
   "prompts": [
+    {
+      "id": 344,
+      "empresa": "VIGUINI ENGENHARIA",
+      "pergunta": "mais mesmo com esse preenchimento os valores de impostos não serão aplicados automaticamente aos orçamentos",
+      "resposta": "Correto: mesmo cadastrando os impostos do faturamento nas configurações, esses valores não são aplicados automaticamente aos orçamentos no Obra Prima. Eles servem principalmente para geração de relatórios financeiros, nota fiscal e controle do faturamento, mas o orçamento técnico (custos previstos de obra) não faz a inclusão automática de tributos como encargos, impostos ou BDI baseados nessas faixas.\n\nNo orçamento da obra, o BDI e a estrutura tributária (impostos, encargos, taxas) são definidos",
+      "data": "18/12 12:11",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 342,
+      "empresa": "VIGUINI ENGENHARIA",
+      "pergunta": "é possivel configurar minha faixa tributária no orçamento?",
+      "resposta": "O sistema não traz uma instrução específica sobre configurar faixa tributária diretamente no orçamento. O que pode ser ajustado é o cadastro de impostos do faturamento nas configurações financeiras, que influencia os tributos considerados nos processos de orçamento.\n\nVeja como configurar:\n\n1. Acesse o menu Configurações.\n2. Clique em Financeiro e depois em Tributos de faturamento.\n3. Use a coluna Ações para editar ou excluir um tributo.\n4. Clique em Novo para incluir.\n5. Preencha a descrição do ",
+      "data": "18/12 12:09",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 340,
+      "empresa": "VIGUINI ENGENHARIA",
+      "pergunta": "limpeza e regularização do terreno",
+      "resposta": "Resumo do orçamento da obra Limpeza e Regularização do Terreno (VIGUINI ENGENHARIA LTDA):\n\n- Não há cronograma: previsto x realizado e desvio orçamentário não podem ser analisados, pois o orçamento não tem períodos cadastrados.\n- Curva ABC: Servente de Obras (Horista) pesa 56,19% do custo total. Com Serralheiro e Alimentação, acumulam 75,8% do orçamento — o foco está na mão de obra horista.\n- Inconsistências: não há erros, estouros de custo, compras acima do preço de referência ou itens sem preç",
+      "data": "18/12 12:07",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 338,
+      "empresa": "VIGUINI ENGENHARIA",
+      "pergunta": "vamos analisar o orçamento 000141",
+      "resposta": "Não existe nenhuma obra com o nome \"000141\". Por favor, confira o nome do orçamento ou informe outro dado para que eu possa localizar a obra correta. Se preferir, posso listar as obras disponíveis no sistema para você escolher. Como prefere seguir?",
+      "data": "18/12 12:05",
+      "atendido": true,
+      "sugestao": null
+    },
     {
       "id": 336,
       "empresa": "RODCON",
@@ -774,11 +826,13 @@
     }
   ],
   "promptStats": {
-    "total": 59,
-    "atendidos": 50,
+    "total": 63,
+    "atendidos": 54,
     "limitacoes": 9
   },
-  "newCompanies": [],
+  "newCompanies": [
+    "VIGUINI ENGENHARIA"
+  ],
   "insights": [
     {
       "titulo": "Acesso a dados de ferramentas e equipamentos",
