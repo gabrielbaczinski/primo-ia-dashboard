@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T15:13:23.725Z",
+  "generatedAt": "2026-12-18T15:37:09.000Z",
   "kpis": {
     "totalTokens": 1380511,
     "companies": 21,
@@ -830,41 +830,39 @@
     "atendidos": 54,
     "limitacoes": 9
   },
-  "newCompanies": [
-    "VIGUINI ENGENHARIA"
-  ],
+  "newCompanies": [],
   "insights": [
     {
-      "titulo": "Acesso a dados de ferramentas e equipamentos",
-      "descricao": "O assistente não expõe registros de ferramentas, escoras e equipamentos locados por obra, impedindo análise de custo operacional via consulta.",
+      "titulo": "Ferramentas e locações não consultáveis",
+      "descricao": "O assistente não acessa dados de ferramentas, escoras e equipamentos locados por obra, gerando pedidos sem atendimento recorrentes.",
       "impacto": "alto",
       "frequencia": 3,
       "prioridade": 88
     },
     {
-      "titulo": "Relatório de apropriações por funcionário",
-      "descricao": "Falta visão consolidada de horas e apropriações por funcionário em todas as obras do período; o sistema só expõe esse dado obra a obra.",
+      "titulo": "Visão de apropriações por funcionário",
+      "descricao": "Falta relatório consolidado de horas e custo por funcionário em múltiplas obras; o sistema só expõe esse dado obra a obra.",
       "impacto": "médio",
       "frequencia": 2,
       "prioridade": 65
     },
     {
-      "titulo": "Consultas consolidadas multi-obra",
-      "descricao": "Usuários precisam de visão cruzada de compras, OCs e cotações em todas as obras simultaneamente; o assistente só consulta uma obra por vez.",
+      "titulo": "Consultas multi-obra consolidadas",
+      "descricao": "Usuários precisam de visão cruzada de pedidos e compras em todas as obras; o assistente só consulta obra por obra.",
       "impacto": "alto",
       "frequencia": 2,
       "prioridade": 60
     },
     {
-      "titulo": "Redirecionamento ao recusar pedidos fora de escopo",
-      "descricao": "Ao recusar pedidos fora do escopo de leitura, o assistente poderia sugerir ativamente o que é possível consultar no mesmo contexto.",
+      "titulo": "Recusa sem redirecionamento claro",
+      "descricao": "Ao recusar pedidos de escrita ou fora do escopo, o assistente poderia sugerir ativamente o que é possível consultar.",
       "impacto": "baixo",
-      "frequencia": 3,
+      "frequencia": 2,
       "prioridade": 42
     },
     {
-      "titulo": "Documentação técnica ausente na base de conhecimento",
-      "descricao": "Funcionalidades de cronograma como dependências com lag de dias não estão documentadas na central de ajuda integrada ao assistente.",
+      "titulo": "Documentação de cronograma ausente",
+      "descricao": "Funcionalidades como dependências com lag de dias não estão documentadas na base de conhecimento do assistente.",
       "impacto": "baixo",
       "frequencia": 1,
       "prioridade": 30
