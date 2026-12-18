@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-17T19:16:25.843Z",
+  "generatedAt": "2026-12-18T11:34:27.649Z",
   "kpis": {
     "totalTokens": 1320445,
     "companies": 20,
     "daysWithUsage": 4,
     "primeiroDia": "2026-12-10T00:00:00-03:00",
     "ultimoDia": "2026-12-17T00:00:00-03:00",
-    "fullResponseRate": 82
+    "fullResponseRate": 85
   },
   "companies": [
     {
@@ -771,44 +771,14 @@
       "data": "15/12 09:45",
       "atendido": false,
       "sugestao": "Integrar módulo de controle de ferramentas, locações e equipamentos com datas de início/fim por obra"
-    },
-    {
-      "id": 172,
-      "empresa": "GIGLIO Engenharia",
-      "pergunta": "existem mas marcadas como inativas",
-      "resposta": "O Primo IA não mostra a quantidade orçada de itens específicos (como metros de tubos) nas obras, nem lista quantitativos de insumos. Só é possível ver dados consolidados, como status, avanço físico e valores totais.\n\nPosso trazer um panorama das obras inativas, com os dados disponíveis. Gostaria de ver esse resumo?",
-      "data": "10/12 17:14",
-      "atendido": false,
-      "sugestao": "Ampliar a integração para que o assistente acesse: existem mas marcadas como inativas"
-    },
-    {
-      "id": 170,
-      "empresa": "GIGLIO Engenharia",
-      "pergunta": "não da para ver quantos metros foram orçados então? apenas nas obras marcadas como finalizadas?",
-      "resposta": "No momento, não há obras marcadas como finalizadas no sistema. Por isso, não é possível consultar a quantidade orçada de metros de tubos nessas obras.\n\nSe quiser, posso verificar para obras em outras situações (como em andamento ou todas as obras). Deseja consultar para obras em outra situação?",
-      "data": "10/12 17:13",
-      "atendido": true,
-      "sugestao": null
-    },
-    {
-      "id": 168,
-      "empresa": "GIGLIO Engenharia",
-      "pergunta": "é possível ver, quantos metros totais de tubos, foram usadas nas obras marcadas como \"finaalizadas\"?",
-      "resposta": "Não é possível ver o consumo total em metros de tubos nas obras finalizadas, pois o sistema não traz esse dado diretamente.\n\nPosso mostrar, se quiser, o valor total comprado de tubos (por valor e quantidade) ou os materiais mais comprados nessas obras. Gostaria de ver quanto foi comprado em tubos nas obras finalizadas?",
-      "data": "10/12 17:13",
-      "atendido": false,
-      "sugestao": "Aprimorar a resposta para incluir dados diretos, sem reformulação necessária pelo usuário"
     }
   ],
   "promptStats": {
-    "total": 62,
-    "atendidos": 51,
-    "limitacoes": 11
+    "total": 59,
+    "atendidos": 50,
+    "limitacoes": 9
   },
-  "newCompanies": [
-    "W&W Engenharia",
-    "Umapei Construtora"
-  ],
+  "newCompanies": [],
   "insights": [
     {
       "titulo": "Acesso a dados de ferramentas e equipamentos",
@@ -818,13 +788,6 @@
       "prioridade": 88
     },
     {
-      "titulo": "Consultas consolidadas multi-obra",
-      "descricao": "O assistente consulta uma obra por vez; usuários precisam de visão consolidada de compras, OCs e cotações em aberto em todas as obras simultaneamente.",
-      "impacto": "alto",
-      "frequencia": 4,
-      "prioridade": 82
-    },
-    {
       "titulo": "Relatório de apropriações por funcionário",
       "descricao": "Falta visão consolidada de horas e apropriações por funcionário em todas as obras do período; o sistema só expõe esse dado obra a obra.",
       "impacto": "médio",
@@ -832,18 +795,25 @@
       "prioridade": 65
     },
     {
-      "titulo": "Dados granulares de composições e quantitativos",
-      "descricao": "O assistente expõe apenas totais por fase do orçamento; composições, itens detalhados e quantitativos de insumos por etapa não estão acessíveis para consulta.",
-      "impacto": "médio",
+      "titulo": "Consultas consolidadas multi-obra",
+      "descricao": "Usuários precisam de visão cruzada de compras, OCs e cotações em todas as obras simultaneamente; o assistente só consulta uma obra por vez.",
+      "impacto": "alto",
       "frequencia": 2,
-      "prioridade": 58
+      "prioridade": 60
     },
     {
-      "titulo": "Redirecionamento quando recusa solicitação",
-      "descricao": "Ao recusar pedidos fora do escopo de leitura, o assistente poderia sugerir ativamente o que é possível consultar dentro do mesmo contexto do usuário.",
+      "titulo": "Redirecionamento ao recusar pedidos fora de escopo",
+      "descricao": "Ao recusar pedidos fora do escopo de leitura, o assistente poderia sugerir ativamente o que é possível consultar no mesmo contexto.",
       "impacto": "baixo",
       "frequencia": 3,
-      "prioridade": 40
+      "prioridade": 42
+    },
+    {
+      "titulo": "Documentação técnica ausente na base de conhecimento",
+      "descricao": "Funcionalidades de cronograma como dependências com lag de dias não estão documentadas na central de ajuda integrada ao assistente.",
+      "impacto": "baixo",
+      "frequencia": 1,
+      "prioridade": 30
     }
   ]
 }
