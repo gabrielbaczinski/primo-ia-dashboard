@@ -189,19 +189,29 @@ function TokenRanking() {
 
 // ── Day Breakdown ────────────────────────────────────────────────
 function DayBreakdown() {
-  const [open, setOpen] = useState({})
+  const latestDate = dump.dailyData[dump.dailyData.length - 1]?.date
+  const [open, setOpen] = useState({ [latestDate]: true })
   const toggle = (date) => setOpen(prev => ({ ...prev, [date]: !prev[date] }))
+
+  function promptsForDay(isoDate) {
+    const [, mm, dd] = isoDate.split('-')
+    const prefix = `${dd}/${mm}`
+    return dump.prompts.filter(p => p.data.startsWith(prefix))
+  }
 
   return (
     <div className="day-breakdown">
       {[...dump.dailyData].reverse().map(day => {
         const isOpen = !!open[day.date]
+        const isLatest = day.date === latestDate
         const maxComp = day.companies[0]?.tokens || 1
+        const dayPrompts = isOpen ? promptsForDay(day.date) : []
         return (
-          <div className="day-card" key={day.date}>
+          <div className={`day-card${isLatest ? ' today' : ''}`} key={day.date}>
             <div className="day-card-header" onClick={() => toggle(day.date)}>
               <div className="day-info">
                 <span className="day-name">{formatDayLabel(day.date)}</span>
+                {isLatest && <span className="day-today-badge">hoje</span>}
               </div>
               <div className="day-stats">
                 <div className="day-stat">
@@ -227,6 +237,32 @@ function DayBreakdown() {
                     <div className="company-bar-pct">{((c.tokens / day.total) * 100).toFixed(1)}%</div>
                   </div>
                 ))}
+                {dayPrompts.length > 0 && (
+                  <div className="day-prompts">
+                    <div className="day-prompts-title">
+                      {dayPrompts.length} prompt{dayPrompts.length !== 1 ? 's' : ''} do dia
+                      <span className="day-prompts-stats">
+                        {dayPrompts.filter(p => p.atendido).length} atendidos
+                        {dayPrompts.filter(p => !p.atendido).length > 0 && ` · ${dayPrompts.filter(p => !p.atendido).length} limitações`}
+                      </span>
+                    </div>
+                    {dayPrompts.map(p => (
+                      <div className={`day-prompt-item${p.atendido ? '' : ' limitacao'}`} key={p.id}>
+                        <div className="day-prompt-meta">
+                          <span className="day-prompt-company">{p.empresa}</span>
+                          <span className={`day-prompt-status ${p.atendido ? 'atendido' : 'limitacao'}`}>
+                            {p.atendido ? '✓' : '✗'}
+                          </span>
+                          <span className="day-prompt-time">{p.data.slice(6)}</span>
+                        </div>
+                        <div className="day-prompt-text">"{p.pergunta}"</div>
+                        {!p.atendido && p.sugestao && (
+                          <div className="day-prompt-sugestao">{p.sugestao}</div>
+                        )}
+                      </div>
+                    ))}
+                  </div>
+                )}
               </div>
             )}
           </div>

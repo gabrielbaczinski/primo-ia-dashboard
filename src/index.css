@@ -180,7 +180,44 @@ body {
 .chevron { font-size: 13px; color: var(--text-muted); transition: transform 0.2s; line-height: 1; }
 .chevron.open { transform: rotate(180deg); }
 
+.day-card.today { border-top-color: var(--accent); }
+.day-today-badge {
+  font-size: 10px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase;
+  color: var(--accent); background: rgba(79,142,247,0.1); border: 1px solid rgba(79,142,247,0.25);
+  padding: 2px 7px;
+}
+
 .day-companies { padding: 2px 0 20px; border-top: 1px solid var(--border); }
+
+/* prompts dentro do dia expandido */
+.day-prompts { margin-top: 16px; border-top: 1px solid var(--border); padding-top: 14px; }
+.day-prompts-title {
+  font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em;
+  color: var(--text-muted); margin-bottom: 10px; display: flex; align-items: center; gap: 10px;
+}
+.day-prompts-stats { font-weight: 400; color: var(--text-muted); letter-spacing: 0; text-transform: none; }
+.day-prompt-item {
+  padding: 10px 0; border-bottom: 1px solid var(--border);
+}
+.day-prompt-item:last-child { border-bottom: none; }
+.day-prompt-item.limitacao .day-prompt-text { color: var(--text-secondary); }
+.day-prompt-meta {
+  display: flex; align-items: center; gap: 8px; margin-bottom: 5px;
+}
+.day-prompt-company { font-size: 12px; font-weight: 600; color: var(--text-primary); }
+.day-prompt-status { font-size: 11px; font-weight: 700; }
+.day-prompt-status.atendido { color: var(--success); }
+.day-prompt-status.limitacao { color: var(--danger); }
+.day-prompt-time {
+  font-size: 11px; color: var(--text-muted);
+  font-family: 'SF Mono', 'Fira Code', monospace; margin-left: auto;
+}
+.day-prompt-text { font-size: 13px; color: var(--text-secondary); line-height: 1.5; }
+.day-prompt-sugestao {
+  margin-top: 6px; font-size: 12px; color: var(--warning);
+  padding-left: 10px; border-left: 2px solid var(--warning);
+}
+
 .company-bar-row {
   display: grid; grid-template-columns: 160px 1fr 84px 52px;
   gap: 12px; align-items: center; padding: 7px 0;
