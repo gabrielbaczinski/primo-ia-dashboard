@@ -290,8 +290,8 @@
       "pergunta": "vamos analisar o orçamento 000141",
       "resposta": "Não existe nenhuma obra com o nome \"000141\". Por favor, confira o nome do orçamento ou informe outro dado para que eu possa localizar a obra correta. Se preferir, posso listar as obras disponíveis no sistema para você escolher. Como prefere seguir?",
       "data": "18/12 12:05",
-      "atendido": true,
-      "sugestao": null
+      "atendido": false,
+      "sugestao": "O assistente confundiu orçamento (número 000141) com nome de obra. Deve localizar orçamentos pelo número diretamente, não buscar uma obra com esse nome."
     },
     {
       "id": 336,
@@ -497,8 +497,8 @@
       "pergunta": "Quais os pedidos de compra pendentes de recbimento da filial SC ?",
       "resposta": "O sistema não mostra os pedidos de compra pendentes de recebimento da filial SC em uma lista geral; é preciso consultar obra por obra.\n\nSe quiser os pedidos pendentes de uma obra específica, por favor me diga o nome exato da obra (como está cadastrada), ou se preferir um panorama resumido de compras/gastos por obra da filial SC, posso trazer também. O que prefere?",
       "data": "17/12 09:09",
-      "atendido": true,
-      "sugestao": null
+      "atendido": false,
+      "sugestao": "O assistente não consegue consolidar pedidos pendentes de múltiplas obras por filial — requer consulta obra a obra. Falta visão consolidada por filial/empresa."
     },
     {
       "id": 290,
@@ -827,8 +827,8 @@
   ],
   "promptStats": {
     "total": 63,
-    "atendidos": 54,
-    "limitacoes": 9
+    "atendidos": 52,
+    "limitacoes": 11
   },
   "newCompanies": [],
   "insights": [
