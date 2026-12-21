@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-21T11:33:11.017Z",
+  "generatedAt": "2026-12-21T12:57:52.745Z",
   "kpis": {
-    "totalTokens": 1514127,
-    "companies": 24,
-    "daysWithUsage": 6,
+    "totalTokens": 1529036,
+    "companies": 25,
+    "daysWithUsage": 7,
     "primeiroDia": "2026-12-10T00:00:00-03:00",
-    "ultimoDia": "2026-12-19T00:00:00-03:00",
+    "ultimoDia": "2026-12-21T00:00:00-03:00",
     "fullResponseRate": 84
   },
   "companies": [
@@ -13,19 +13,19 @@
       "name": "Grupo PGO",
       "rawName": "Grupo PGO - Propósito Gestão de Obras",
       "tokens": 244855,
-      "pct": "16.2"
+      "pct": "16.0"
     },
     {
       "name": "RODCON",
       "rawName": "RODCON SERVICOS UNIPESSOAL LTDA",
       "tokens": 206431,
-      "pct": "13.6"
+      "pct": "13.5"
     },
     {
       "name": "Silveira Construções",
       "rawName": "SILVEIRA CONSTRUÇÕES E EMPREENDIMENTOS LTDA",
       "tokens": 172768,
-      "pct": "11.4"
+      "pct": "11.3"
     },
     {
       "name": "CE Nossa Engenharia",
@@ -37,31 +37,31 @@
       "name": "Monte Engenharia",
       "rawName": "Monte Engenharia Ltda",
       "tokens": 102348,
-      "pct": "6.8"
+      "pct": "6.7"
     },
     {
       "name": "VIGUINI ENGENHARIA",
       "rawName": "VIGUINI ENGENHARIA LTDA",
       "tokens": 98424,
-      "pct": "6.5"
+      "pct": "6.4"
     },
     {
       "name": "W&W Engenharia",
       "rawName": "W&W Engenharia Ltda",
       "tokens": 92386,
-      "pct": "6.1"
+      "pct": "6.0"
     },
     {
       "name": "TEZA Engenharia",
       "rawName": "TEZA ENGENHARIA E CONSTRUÇÕES LTDA",
       "tokens": 58564,
-      "pct": "3.9"
+      "pct": "3.8"
     },
     {
       "name": "Parque Engenharia",
       "rawName": "PARQUE ENGENHARIA E CONSTRUCAO LTDA",
       "tokens": 55736,
-      "pct": "3.7"
+      "pct": "3.6"
     },
     {
       "name": "Prista Construtora",
@@ -128,6 +128,12 @@
       "rawName": "Allianz Construção de Obras Ltda",
       "tokens": 16105,
       "pct": "1.1"
+    },
+    {
+      "name": "OLIVARES ENGENHARIA PROJETOS",
+      "rawName": "OLIVARES ENGENHARIA PROJETOS LTDA",
+      "tokens": 14909,
+      "pct": "1.0"
     },
     {
       "name": "AC CON Construções",
@@ -294,9 +300,28 @@
         }
       ],
       "total": 25788
+    },
+    {
+      "date": "2026-12-21",
+      "companies": [
+        {
+          "name": "OLIVARES ENGENHARIA PROJETOS",
+          "tokens": 14909
+        }
+      ],
+      "total": 14909
     }
   ],
   "prompts": [
+    {
+      "id": 370,
+      "empresa": "OLIVARES ENGENHARIA PROJETOS",
+      "pergunta": "relatorio cliente rogerio",
+      "resposta": "Relatório geral da obra ROGERIO MORENO LOPES:\n\n- Contas a receber: o relatório detalha os valores a receber desta obra.\n- Não há Curva S (avanço físico), medição por fase nem previsto x realizado de custo, pois a obra não possui planejamento, medição nem orçamento principal cadastrado.\n- Não existem contas a pagar até o momento.\n\nO relatório completo (incluindo gráficos e tabelas das contas a receber) está disponível no painel e pode ser exportado em PDF.\n\nSe quiser, posso gerar um relatório fin",
+      "data": "21/12 09:36",
+      "atendido": true,
+      "sugestao": null
+    },
     {
       "id": 368,
       "empresa": "CONSTRU SAT CONSTRUTORA",
@@ -974,46 +999,48 @@
     }
   ],
   "promptStats": {
-    "total": 75,
-    "atendidos": 63,
+    "total": 76,
+    "atendidos": 64,
     "limitacoes": 12
   },
-  "newCompanies": [],
+  "newCompanies": [
+    "OLIVARES ENGENHARIA PROJETOS"
+  ],
   "insights": [
     {
-      "titulo": "Ferramentas e locações não consultáveis",
-      "descricao": "Dados de ferramentas, escoras e equipamentos locados por obra são inacessíveis, gerando recusas recorrentes.",
+      "titulo": "RODCON: 206k tokens em um único dia de aprovações",
+      "descricao": "Em 17/12, a RODCON gerou 206.431 tokens explorando todo o fluxo de aprovação de OC e documentos a pagar — maior pico diário da semana. Indica usuário avançado com alta dependência do módulo de aprovações.",
+      "impacto": "alto",
+      "frequencia": 9,
+      "prioridade": 90
+    },
+    {
+      "titulo": "Ferramentas e locações: limitação mais frequente da semana",
+      "descricao": "TEZA Engenharia fez 3 tentativas de consultar ferramentas e equipamentos locados por obra. O assistente recusou todas por falta de acesso ao módulo. É a limitação de maior impacto ainda sem solução.",
       "impacto": "alto",
       "frequencia": 3,
-      "prioridade": 88
+      "prioridade": 85
     },
     {
-      "titulo": "Proposta comercial fora do escopo",
-      "descricao": "O assistente recusa pedidos de edição e criação de proposta comercial, que poderiam ser atendidos com dados do orçamento.",
+      "titulo": "OLIVARES estreou com 14.909 tokens no dia da liberação",
+      "descricao": "Nova empresa entrou hoje (21/12) e já consumiu 14.909 tokens na primeira sessão — consultando relatório geral de obra de cliente. O onboarding imediato confirma que novas empresas liberam uso rapidamente.",
       "impacto": "médio",
-      "frequencia": 2,
-      "prioridade": 68
-    },
-    {
-      "titulo": "Apropriações consolidadas por funcionário",
-      "descricao": "Falta relatório consolidado de horas e custo por funcionário em múltiplas obras; o sistema só expõe esse dado obra a obra.",
-      "impacto": "médio",
-      "frequencia": 2,
+      "frequencia": 1,
       "prioridade": 65
     },
     {
-      "titulo": "Itens sem apropriação não identificados",
-      "descricao": "O assistente não lista itens do orçamento sem apropriação de custo, impedindo diagnóstico de lacunas por obra.",
+      "titulo": "Relatório de solicitações de compra confirmado como gap",
+      "descricao": "CONSTRU SAT solicitou exportação de relatório de solicitações por período (01/11 a 19/12) e recebeu recusa: o módulo não existe no Primo IA. Limitação #12 do relatório oficial confirmada em produção.",
       "impacto": "médio",
       "frequencia": 1,
-      "prioridade": 55
+      "prioridade": 60
     },
     {
-      "titulo": "Lançamentos diretos não executáveis",
-      "descricao": "Usuários esperam que o assistente realize lançamentos financeiros e ações de escrita; o Primo IA é somente leitura por design.",
+      "titulo": "Taxa de atendimento de 84% com base em 76 prompts",
+      "descricao": "64 de 76 prompts foram atendidos nesta semana. As 12 limitações concentram-se em ferramentas/locações (3), apropriações por funcionário (2) e relatórios não disponíveis (2). Padrão estável em relação à semana anterior.",
       "impacto": "baixo",
-      "frequencia": 2,
-      "prioridade": 40
+      "frequencia": 12,
+      "prioridade": 42
     }
   ]
 }
