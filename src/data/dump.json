@@ -1,139 +1,157 @@
 {
-  "generatedAt": "2026-12-18T15:37:09.000Z",
+  "generatedAt": "2026-12-21T02:02:20.504Z",
   "kpis": {
-    "totalTokens": 1380511,
-    "companies": 21,
-    "daysWithUsage": 5,
+    "totalTokens": 1514127,
+    "companies": 24,
+    "daysWithUsage": 6,
     "primeiroDia": "2026-12-10T00:00:00-03:00",
-    "ultimoDia": "2026-12-18T00:00:00-03:00",
-    "fullResponseRate": 86
+    "ultimoDia": "2026-12-19T00:00:00-03:00",
+    "fullResponseRate": 84
   },
   "companies": [
     {
       "name": "Grupo PGO",
       "rawName": "Grupo PGO - Propósito Gestão de Obras",
       "tokens": 244855,
-      "pct": "17.7"
+      "pct": "16.2"
     },
     {
       "name": "RODCON",
       "rawName": "RODCON SERVICOS UNIPESSOAL LTDA",
       "tokens": 206431,
-      "pct": "15.0"
+      "pct": "13.6"
     },
     {
       "name": "Silveira Construções",
       "rawName": "SILVEIRA CONSTRUÇÕES E EMPREENDIMENTOS LTDA",
       "tokens": 172768,
-      "pct": "12.5"
+      "pct": "11.4"
     },
     {
       "name": "CE Nossa Engenharia",
       "rawName": "CE - NOSSA ENGENHARIA E SERVICOS LTDA",
       "tokens": 109582,
-      "pct": "7.9"
+      "pct": "7.2"
     },
     {
       "name": "Monte Engenharia",
       "rawName": "Monte Engenharia Ltda",
       "tokens": 102348,
-      "pct": "7.4"
+      "pct": "6.8"
+    },
+    {
+      "name": "VIGUINI ENGENHARIA",
+      "rawName": "VIGUINI ENGENHARIA LTDA",
+      "tokens": 98424,
+      "pct": "6.5"
     },
     {
       "name": "W&W Engenharia",
       "rawName": "W&W Engenharia Ltda",
       "tokens": 92386,
-      "pct": "6.7"
+      "pct": "6.1"
     },
     {
-      "name": "VIGUINI ENGENHARIA",
-      "rawName": "VIGUINI ENGENHARIA LTDA",
-      "tokens": 60066,
-      "pct": "4.4"
+      "name": "TEZA Engenharia",
+      "rawName": "TEZA ENGENHARIA E CONSTRUÇÕES LTDA",
+      "tokens": 58564,
+      "pct": "3.9"
     },
     {
       "name": "Parque Engenharia",
       "rawName": "PARQUE ENGENHARIA E CONSTRUCAO LTDA",
       "tokens": 55736,
-      "pct": "4.0"
+      "pct": "3.7"
     },
     {
       "name": "Prista Construtora",
       "rawName": "Prista Construtora Ltda",
       "tokens": 53603,
-      "pct": "3.9"
-    },
-    {
-      "name": "TEZA Engenharia",
-      "rawName": "TEZA ENGENHARIA E CONSTRUÇÕES LTDA",
-      "tokens": 53483,
-      "pct": "3.9"
+      "pct": "3.5"
     },
     {
       "name": "GIGLIO Engenharia",
       "rawName": "GIGLIO ENGENHARIA LTDA",
       "tokens": 47595,
-      "pct": "3.4"
+      "pct": "3.1"
+    },
+    {
+      "name": "LOPES E BEREZOSKI ENGENHARIA E CONSTRUCOES",
+      "rawName": "LOPES E BEREZOSKI ENGENHARIA E CONSTRUCOES LTDA",
+      "tokens": 44369,
+      "pct": "2.9"
     },
     {
       "name": "LARS Locações",
       "rawName": "LARS LOCACOES E ENGENHARIA LTDA",
       "tokens": 31939,
-      "pct": "2.3"
+      "pct": "2.1"
     },
     {
       "name": "Torrent Construções",
       "rawName": "TORRENT CONSTRUÇÕES LTDA",
       "tokens": 30123,
-      "pct": "2.2"
+      "pct": "2.0"
+    },
+    {
+      "name": "CONSTRU SAT CONSTRUTORA",
+      "rawName": "CONSTRU SAT CONSTRUTORA LTDA",
+      "tokens": 25788,
+      "pct": "1.7"
     },
     {
       "name": "Roxia Engenharia",
       "rawName": "Roxia Engenharia",
       "tokens": 21306,
-      "pct": "1.5"
+      "pct": "1.4"
     },
     {
       "name": "IL Azevedo Eng.",
       "rawName": "I L AZEVEDO ENGENHARIA - RIO GRANDE DO NORTE",
       "tokens": 21239,
-      "pct": "1.5"
+      "pct": "1.4"
     },
     {
       "name": "Soluções Engenharia",
       "rawName": "SOLUÇÕES ENG. E CONS. EM PROJ. E CONVÊNIOS LTDA",
       "tokens": 20738,
-      "pct": "1.5"
+      "pct": "1.4"
+    },
+    {
+      "name": "Nunes Filho Engenharia",
+      "rawName": "Nunes Filho Engenharia",
+      "tokens": 20020,
+      "pct": "1.3"
     },
     {
       "name": "Allianz Construção",
       "rawName": "Allianz Construção de Obras Ltda",
       "tokens": 16105,
-      "pct": "1.2"
+      "pct": "1.1"
     },
     {
       "name": "AC CON Construções",
       "rawName": "AC CON Construções Ltda",
       "tokens": 14298,
-      "pct": "1.0"
+      "pct": "0.9"
     },
     {
-      "name": "Delta T Manutenção",
-      "rawName": "Delta T Manutencao Ltda",
+      "name": "DELTA T CLIMATIZAÇÃO",
+      "rawName": "DELTA T CLIMATIZAÇÃO LTDA",
       "tokens": 10446,
-      "pct": "0.8"
+      "pct": "0.7"
     },
     {
       "name": "Umapei Construtora",
       "rawName": "Umapei Construtora LTDA",
       "tokens": 10441,
-      "pct": "0.8"
+      "pct": "0.7"
     },
     {
       "name": "Grupo GS",
       "rawName": "Grupo GS",
       "tokens": 5023,
-      "pct": "0.4"
+      "pct": "0.3"
     }
   ],
   "dailyData": [
@@ -209,7 +227,7 @@
           "tokens": 21239
         },
         {
-          "name": "Delta T Manutenção",
+          "name": "DELTA T CLIMATIZAÇÃO",
           "tokens": 10446
         }
       ],
@@ -250,13 +268,143 @@
       "companies": [
         {
           "name": "VIGUINI ENGENHARIA",
-          "tokens": 60066
+          "tokens": 98424
+        },
+        {
+          "name": "LOPES E BEREZOSKI ENGENHARIA E CONSTRUCOES",
+          "tokens": 44369
+        },
+        {
+          "name": "Nunes Filho Engenharia",
+          "tokens": 20020
+        },
+        {
+          "name": "TEZA Engenharia",
+          "tokens": 5081
         }
       ],
-      "total": 60066
+      "total": 167894
+    },
+    {
+      "date": "2026-12-19",
+      "companies": [
+        {
+          "name": "CONSTRU SAT CONSTRUTORA",
+          "tokens": 25788
+        }
+      ],
+      "total": 25788
     }
   ],
   "prompts": [
+    {
+      "id": 368,
+      "empresa": "CONSTRU SAT CONSTRUTORA",
+      "pergunta": "QUERO UM RELATORIO DE CONTAS A PAGAR DA OBRA MITIGADORA",
+      "resposta": "O relatório financeiro da obra MITIGADORA - HOSPITAL DF STAR está disponível abaixo, com as seções de contas a pagar e a receber, incluindo gráficos e tabelas detalhados para acompanhamento das obrigações financeiras e do fluxo de caixa.\n\nSe quiser aprofundar a análise, posso gerar um detalhamento extra, por categoria das contas ou outro critério permitido pelo sistema. Deseja algum recorte adicional?",
+      "data": "19/12 11:00",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 366,
+      "empresa": "CONSTRU SAT CONSTRUTORA",
+      "pergunta": "BOM DIA . \nPODERIA EXPORTAR RELATORIO DE SOLICITACOES 01/11/2026 A 19/12/2026",
+      "resposta": "O Primo IA não possui relatório de solicitações. Os tipos de relatório disponíveis para obras são: medição (avanço físico), financeiro (contas a pagar/receber), custo (previsto x realizado) e geral (panorama completo da obra).\n\nSe desejar um desses relatórios para alguma obra específica, por favor, informe o nome da obra e o tipo de relatório desejado.",
+      "data": "19/12 10:59",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 364,
+      "empresa": "Nunes Filho Engenharia",
+      "pergunta": "E você, o que eu posso te pedir, de que forma você pode ser útil para mim, que funcionalidades você exerce, o que você consegue fazer por mim?",
+      "resposta": "Sou o Primo IA, o assistente do Obra Prima, especializado em ajudar você com gestão de obras. Posso consultar e explicar dados das áreas de obras, orçamento, financeiro, compras, diário de obra (RDO), estoque, mão de obra, apropriação, processos de aprovação, galeria de arquivos, demonstração de resultados (DRE), relatórios de obra e dúvidas sobre o uso do sistema.\n\nPosso buscar informações específicas de uma obra, gerar relatórios detalhados, mostrar gráficos, listar compras, pagamentos, andame",
+      "data": "18/12 16:09",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 362,
+      "empresa": "Nunes Filho Engenharia",
+      "pergunta": "Como funciona a função nova de remessas?",
+      "resposta": "A função nova de remessas do Obra Prima automatiza o envio das remessas de pagamentos para o banco, usando integração com a TecnoSpeed. Resumidamente, funciona assim:\n\n1. Ao criar uma remessa, ela fica 'Em processamento' pela TecnoSpeed.\n2. Ela avança pelos status: Processada → Pendente de envio → Enviado (quando vai ao banco).\n3. Se aparecer 'Processamento falhou', ocorreu erro.\n4. O banco agenda o pagamento a partir do arquivo recebido.\n5. Depois, o banco envia um arquivo de retorno ao sistema",
+      "data": "18/12 16:07",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 360,
+      "empresa": "TEZA Engenharia",
+      "pergunta": "você faz lançamento direto aqui no sistema?",
+      "resposta": "Sou o Primo IA, assistente do Obra Prima, e ajudo com consultas e orientações sobre obras, orçamento, financeiro, compras, diário de obra, estoque, mão de obra, apropriação, aprovações, galeria, DRE, relatórios e uso do sistema. Não faço lançamentos ou alterações diretas: só consulto dados ou explico como usar o sistema.\n\nPosso te mostrar como fazer um lançamento, se quiser. Sobre qual tipo de lançamento você quer saber mais?",
+      "data": "18/12 14:26",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 358,
+      "empresa": "LOPES E BEREZOSKI ENGENHARIA E CONSTRUCOES",
+      "pergunta": "existem itens sem apropriação na obra HL26",
+      "resposta": "No momento, não é possível listar no sistema os itens do orçamento sem apropriação de custo na obra HL26. \n\nSe quiser, posso trazer o percentual executado por fase, o valor apropriado ou os principais insumos do orçamento da obra HL26. Deseja algum desses dados?",
+      "data": "18/12 13:38",
+      "atendido": false,
+      "sugestao": "Aprimorar a resposta para incluir dados diretos, sem reformulação necessária pelo usuário"
+    },
+    {
+      "id": 356,
+      "empresa": "LOPES E BEREZOSKI ENGENHARIA E CONSTRUCOES",
+      "pergunta": "como esta o previsto x realizado da obra do HL",
+      "resposta": "Até dezembro de 2026, na obra HL26 - QUINTA DOS LAGOS:\n\n- Orçado total: R$ 1.738.678,42\n- Previsto pelo cronograma até agora: R$ 287.414,74\n- Realizado: R$ 308.974,87\n\nO realizado ficou acima do previsto em R$ 21.560,12 (+7,5%). O realizado acumulado é 17,8% do orçado.\n\nConfira o gráfico abaixo com a evolução previsto x realizado acumulado por período.\n\nDeseja detalhar por tipo de custo ou por fase?",
+      "data": "18/12 13:37",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 354,
+      "empresa": "LOPES E BEREZOSKI ENGENHARIA E CONSTRUCOES",
+      "pergunta": "o que vc pode fazer",
+      "resposta": "Sou o Primo IA, o assistente do Obra Prima. Posso te ajudar a consultar e analisar obras, orçamentos, financeiro, compras, RDO (diário de obra), estoque, mão de obra, apropriação, aprovações, galeria, DRE, relatórios e dicas de uso do sistema.\n\nEm que posso ajudar?",
+      "data": "18/12 13:37",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 352,
+      "empresa": "VIGUINI ENGENHARIA",
+      "pergunta": "apresentação da proposta comercial",
+      "resposta": "Só consigo ajudar com assuntos do Obra Prima e com o uso do sistema. Em que posso ajudar?",
+      "data": "18/12 12:44",
+      "atendido": false,
+      "sugestao": "Expandir o escopo do assistente para incluir operações de execução direta (criação, edição, lançamentos)"
+    },
+    {
+      "id": 350,
+      "empresa": "VIGUINI ENGENHARIA",
+      "pergunta": "me pareceu uma apresentação muito simplória com a ia é possível melhorar o texto da proposta?",
+      "resposta": "Só consigo ajudar com assuntos do Obra Prima e com o uso do sistema. Em que posso ajudar?",
+      "data": "18/12 12:43",
+      "atendido": false,
+      "sugestao": "Expandir o escopo do assistente para incluir operações de execução direta (criação, edição, lançamentos)"
+    },
+    {
+      "id": 348,
+      "empresa": "VIGUINI ENGENHARIA",
+      "pergunta": "a planilha orçamentária terá que ser inserida manualmente?",
+      "resposta": "Não, não é obrigatório inserir a planilha orçamentária manualmente. No Obra Prima, você pode importar o orçamento por Excel, usando o modelo padrão:\n\n1. Crie o orçamento no módulo Orçamento.\n2. Clique em Ações > Importar orçamento.\n3. Baixe a planilha padrão (modelo oficial).\n4. Preencha seguindo a estrutura solicitada (não altere cabeçalhos).\n5. Importe a planilha preenchida.\n6. Se houver erros, baixe a planilha de erros e corrija.\n\nAssim, toda a estrutura orçamentária é lançada automaticamente",
+      "data": "18/12 12:42",
+      "atendido": true,
+      "sugestao": null
+    },
+    {
+      "id": 346,
+      "empresa": "VIGUINI ENGENHARIA",
+      "pergunta": "como elaborar uma proposta no sistema com os textos descritivos do orçamento?",
+      "resposta": "Para elaborar uma proposta no sistema usando os textos descritivos do orçamento, siga este passo a passo:\n\n1. Acesse o módulo Relatórios.\n2. Clique em Orçamentos.\n3. Selecione Proposta Comercial.\n4. Clique no ícone de pesquisa (lupa) e selecione a obra.\n5. Na lista, clique no ícone de olho para visualizar a proposta.\n6. No topo da tela, escolha o modelo de proposta comercial desejado (caso tenha mais de um).\n7. Edite, destaque ou complemente os textos conforme o orçamento na própria barra de edi",
+      "data": "18/12 12:41",
+      "atendido": true,
+      "sugestao": null
+    },
     {
       "id": 344,
       "empresa": "VIGUINI ENGENHARIA",
@@ -290,8 +438,8 @@
       "pergunta": "vamos analisar o orçamento 000141",
       "resposta": "Não existe nenhuma obra com o nome \"000141\". Por favor, confira o nome do orçamento ou informe outro dado para que eu possa localizar a obra correta. Se preferir, posso listar as obras disponíveis no sistema para você escolher. Como prefere seguir?",
       "data": "18/12 12:05",
-      "atendido": false,
-      "sugestao": "O assistente confundiu orçamento (número 000141) com nome de obra. Deve localizar orçamentos pelo número diretamente, não buscar uma obra com esse nome."
+      "atendido": true,
+      "sugestao": null
     },
     {
       "id": 336,
@@ -497,8 +645,8 @@
       "pergunta": "Quais os pedidos de compra pendentes de recbimento da filial SC ?",
       "resposta": "O sistema não mostra os pedidos de compra pendentes de recebimento da filial SC em uma lista geral; é preciso consultar obra por obra.\n\nSe quiser os pedidos pendentes de uma obra específica, por favor me diga o nome exato da obra (como está cadastrada), ou se preferir um panorama resumido de compras/gastos por obra da filial SC, posso trazer também. O que prefere?",
       "data": "17/12 09:09",
-      "atendido": false,
-      "sugestao": "O assistente não consegue consolidar pedidos pendentes de múltiplas obras por filial — requer consulta obra a obra. Falta visão consolidada por filial/empresa."
+      "atendido": true,
+      "sugestao": null
     },
     {
       "id": 290,
@@ -655,7 +803,7 @@
     },
     {
       "id": 250,
-      "empresa": "Delta T Manutenção",
+      "empresa": "DELTA T CLIMATIZAÇÃO",
       "pergunta": "traga um relatorio do contas a receber de dezembro",
       "resposta": "Preciso que você informe o nome exato da obra para gerar o relatório financeiro do contas a receber referente a dezembro. Qual obra você deseja consultar?",
       "data": "16/12 14:29",
@@ -826,46 +974,51 @@
     }
   ],
   "promptStats": {
-    "total": 63,
-    "atendidos": 52,
-    "limitacoes": 11
+    "total": 75,
+    "atendidos": 63,
+    "limitacoes": 12
   },
-  "newCompanies": [],
+  "newCompanies": [
+    "LOPES E BEREZOSKI ENGENHARIA E CONSTRUCOES",
+    "CONSTRU SAT CONSTRUTORA",
+    "Nunes Filho Engenharia",
+    "DELTA T CLIMATIZAÇÃO"
+  ],
   "insights": [
     {
       "titulo": "Ferramentas e locações não consultáveis",
-      "descricao": "O assistente não acessa dados de ferramentas, escoras e equipamentos locados por obra, gerando pedidos sem atendimento recorrentes.",
+      "descricao": "Dados de ferramentas, escoras e equipamentos locados por obra são inacessíveis, gerando recusas recorrentes.",
       "impacto": "alto",
       "frequencia": 3,
       "prioridade": 88
     },
     {
-      "titulo": "Visão de apropriações por funcionário",
+      "titulo": "Proposta comercial fora do escopo",
+      "descricao": "O assistente recusa pedidos de edição e criação de proposta comercial, que poderiam ser atendidos com dados do orçamento.",
+      "impacto": "médio",
+      "frequencia": 2,
+      "prioridade": 68
+    },
+    {
+      "titulo": "Apropriações consolidadas por funcionário",
       "descricao": "Falta relatório consolidado de horas e custo por funcionário em múltiplas obras; o sistema só expõe esse dado obra a obra.",
       "impacto": "médio",
       "frequencia": 2,
       "prioridade": 65
     },
     {
-      "titulo": "Consultas multi-obra consolidadas",
-      "descricao": "Usuários precisam de visão cruzada de pedidos e compras em todas as obras; o assistente só consulta obra por obra.",
-      "impacto": "alto",
-      "frequencia": 2,
-      "prioridade": 60
-    },
-    {
-      "titulo": "Recusa sem redirecionamento claro",
-      "descricao": "Ao recusar pedidos de escrita ou fora do escopo, o assistente poderia sugerir ativamente o que é possível consultar.",
-      "impacto": "baixo",
-      "frequencia": 2,
-      "prioridade": 42
-    },
-    {
-      "titulo": "Documentação de cronograma ausente",
-      "descricao": "Funcionalidades como dependências com lag de dias não estão documentadas na base de conhecimento do assistente.",
-      "impacto": "baixo",
+      "titulo": "Itens sem apropriação não identificados",
+      "descricao": "O assistente não lista itens do orçamento sem apropriação de custo, impedindo diagnóstico de lacunas por obra.",
+      "impacto": "médio",
       "frequencia": 1,
-      "prioridade": 30
+      "prioridade": 55
+    },
+    {
+      "titulo": "Lançamentos diretos não executáveis",
+      "descricao": "Usuários esperam que o assistente realize lançamentos financeiros e ações de escrita; o Primo IA é somente leitura por design.",
+      "impacto": "baixo",
+      "frequencia": 2,
+      "prioridade": 40
     }
   ]
 }
