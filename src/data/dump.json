@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T02:02:20.504Z",
+  "generatedAt": "2026-12-21T11:33:11.017Z",
   "kpis": {
     "totalTokens": 1514127,
     "companies": 24,
@@ -978,12 +978,7 @@
     "atendidos": 63,
     "limitacoes": 12
   },
-  "newCompanies": [
-    "LOPES E BEREZOSKI ENGENHARIA E CONSTRUCOES",
-    "CONSTRU SAT CONSTRUTORA",
-    "Nunes Filho Engenharia",
-    "DELTA T CLIMATIZAÇÃO"
-  ],
+  "newCompanies": [],
   "insights": [
     {
       "titulo": "Ferramentas e locações não consultáveis",
